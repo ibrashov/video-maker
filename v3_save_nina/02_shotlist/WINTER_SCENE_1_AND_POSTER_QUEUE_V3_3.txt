@@ -1,0 +1,116 @@
+=== BCC CORPORATE FILM V3.3 — WINTER SCENE 1 + NEW WINTER POSTER QUEUE ===
+Reference Winter Road Photo: User's uploaded "Живая цепь" winter Caucasus mountain road photo (snowbanks, snow-dusted pines, snowy mountain peaks, asphalt winter road).
+Cast Continuity:
+- Nina: exact face (ref_nina_portrait), red polka-dot headscarf tied under chin, blue-and-white gingham sleeveless dress (matching Scenes 3-6!).
+- Trio: exact faces & costumes (Byvaly fur papakha + striped shirt; Balbes black beret + telnyashka; Trus beige flat cap + charcoal suit).
+- Colleague (formerly Doctor, for Winter Poster): exact face (ref_doctor_face), navy-blue business blazer over light-blue collared blouse, navy trousers, NO white lab coat, NO stethoscope, NO glasses!
+
+============================================================
+PART 1: WINTER SCENE 1 PHOTOS (Nano Banana Pro | 16:9 | x1 | 0 credits)
+============================================================
+*Upload your "Живая цепь" winter road photo into Flow first so you can attach it as the winter road/mountain reference!*
+
+[Photo 1A — S01_02 Start Frame: Retro car driving along snowy mountain road]
+Refs: "Живая цепь" winter road photo (for snowy road & mountains ONLY)
+Prompt:
+Cinematic 16:9 wide establishing 35mm live-action winter comedy film still of the exact same snowy mountain asphalt road, snow-covered pine trees, roadside snowbanks, and sunlit snowy mountain peaks as the reference background (empty road with NO people standing on the road). In the mid-distance driving smoothly toward the camera along the wintry mountain road is a classic light-beige 1960s vintage sedan car with warm glowing headlights and gentle winter exhaust mist. Crisp bright winter daylight, soft snow dust on shoulders, 35mm natural film grain, zero text.
+
+[Photo 1B — S01_02 End Frame: Same retro car cleanly parked/stopped on snowy roadside]
+Refs: Photo 1A + ref_nina_portrait.jpg
+Prompt:
+Exact same locked-off camera angle, exact same snowy mountain road, snow-covered pines, snowbanks, and snowy mountain peaks as Photo 1A, 5 seconds later: the exact same classic light-beige vintage sedan car has now pulled neatly over and come to a complete stop on the right-side snowy shoulder in the medium foreground angled slightly toward camera, headlights gently glowing, subtle white winter exhaust mist from tailpipe. Through the clear front windshield in the driver's seat, the woman from ref_nina_portrait (red polka-dot headscarf) is visible calmly holding the steering wheel. Bright crisp winter daylight, 35mm film grain, zero text.
+
+[Photo 2 — S01_03: Nina inside parked retro car checking morning list (winter outside windows)]
+Refs: ref_nina_portrait.jpg + Photo 1B
+Prompt:
+Cinematic 16:9 medium close-up 35mm live-action winter comedy film still inside the vintage beige sedan parked on the snowy mountain roadside. Seated in the driver's seat is the woman from ref_nina_portrait (exact face, small mole below outer right eye, red polka-dot headscarf tied under chin, blue-and-white gingham sleeveless dress) holding a neat notepad and pen with a cheerful focused smile looking at her checklist. Through the car side windows and rear window, snow-covered pine trees, roadside snowbanks, and snowy winter mountain peaks are clearly visible in crisp bright winter daylight. Warm cozy interior cabin light contrasted with cool crisp winter daylight outside, 50mm lens, 35mm film grain, zero text.
+
+[Photo 3 — S01_04: Nina talking on smartphone inside parked car (winter outside windows)]
+Refs: Photo 2 + ref_nina_portrait.jpg
+Prompt:
+Exact same interior of the vintage beige sedan, exact same snowy winter mountain trees and snowbanks visible outside the car windows, and exact same camera angle as Photo 2: the woman from ref_nina_portrait (exact face, red polka-dot headscarf, blue-white gingham dress) sits in the driver's seat holding a modern black smartphone up to her right ear with one hand on the steering wheel, speaking with a lively expressive corporate smile. Crisp winter daylight through windows, 50mm lens, 35mm film grain, zero text.
+
+[Photo 4 — S01_05: Trio standing on snowy mountain road confronting Nina]
+Refs: "Живая цепь" winter road photo + ref_byvaly_portrait.jpg + ref_balbes_portrait.jpg + ref_trus_portrait.jpg
+Prompt:
+Cinematic 16:9 medium-wide 35mm live-action winter comedy film still on the exact same snowy mountain road, snow-dusted pine trees, snowbanks, and snowy peaks as the first reference image. Standing together in a friendly comedic group facing the camera on the winter road: CENTER is the stocky man from ref_byvaly_portrait (exact face, grey-brown fur papakha hat, beige striped shirt, dark trousers) smiling grandly and gesturing welcomingly with open hands; LEFT is the woman from ref_balbes_portrait (exact face, black beret, black-white striped telnyashka, dark trousers) grinning mischievously; RIGHT is the woman from ref_trus_portrait (exact face, light-beige flat cap, charcoal suit, dark tie) smiling nervously. Crisp bright winter mountain daylight, 50mm lens, 35mm film grain, zero text.
+
+[Photo 5 — S01_06 & S01_07C: Nina standing beside open door of beige vintage car on snowy road]
+Refs: ref_nina_portrait.jpg + Photo 1B
+Prompt:
+Cinematic 16:9 medium close-up 35mm live-action winter comedy film still on the exact same snowy mountain roadside as Photo 1B (snowbanks, snow-dusted pine trees, snowy mountain peaks behind). Standing beside the open driver's door of the parked light-beige vintage sedan is the woman from ref_nina_portrait (exact face, red polka-dot headscarf tied under chin, blue-and-white gingham sleeveless dress), one hand resting casually near the open car door, facing slightly toward the right with a poised skeptical eyebrow raise and amused half-smile. Crisp bright winter daylight, 50mm lens, shallow depth of field, 35mm film grain, zero text.
+
+[Photo 6 — S01_07: Balbes on snowy mountain road holding coffee cup]
+Refs: ref_balbes_portrait.jpg + "Живая цепь" winter road photo
+Prompt:
+Cinematic 16:9 medium close-up 35mm live-action winter comedy film still on the exact same snowy mountain road (snowbanks, snow-covered pine trees, bright snowy peaks softly blurred behind). Center-left stands the woman from ref_balbes_portrait (exact face, black beret tilted slightly, black-and-white horizontal striped telnyashka, dark trousers) holding ONE plain paper takeaway coffee cup in her left hand with light steam rising in the cold winter air, right hand free ready to gesture playfully, cheerful cheeky expression looking toward camera-left. Crisp bright winter daylight, 50mm lens, shallow depth of field, 35mm film grain, zero text.
+
+============================================================
+PART 2: WINTER SCENE 1 VIDEOS (Veo 3.1 - Lite | 8 сек. | x1/x2)
+============================================================
+
+[S01_02 — Car drives along winter mountain road and parks cleanly]
+Первый кадр: Photo 1A | Последний кадр: Photo 1B
+Prompt:
+Locked-off tripod 16:9 wide warm 35mm live-action winter comedy establishing shot transitioning smoothly from start frame to end frame (stable unchanged snowy mountain road, snow-covered pines, snowy peaks, zero background morphing): 0.2-5.5s the classic light-beige vintage sedan drives steadily forward along the wintry mountain road with warm headlights glowing and soft white winter exhaust mist; 5.5-7.8s the car slows down smoothly and pulls cleanly to a complete stop on the snowy right shoulder in the foreground as in the end frame. Crisp winter daylight, gentle vintage engine purr and crunch of tires on wintry asphalt, zero speech.
+
+[S01_03A — Nina morning checklist inside parked car (Part 1 of 2)]
+Первый кадр: Photo 2 | Последний кадр: Photo 2
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged vintage car interior with snowy winter trees outside windows, preserve exact face of woman in red polka-dot headscarf and blue gingham dress): 0.2-4.2s glances warmly at her notepad nodding briskly speaking plainly in a lively conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "Так… комиссии проверены, карточки и сейфы учтены!"; 4.2-7.9s speech is 100% finished — smiles satisfiedly checking her notepad in calm silence (zero cutoff).
+
+[S01_03B — Nina finishes checklist (Part 2 of 2)]
+Первый кадр: Photo 2 | Последний кадр: Photo 2
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged vintage car interior with snowy winter trees outside windows, preserve exact face of woman in red polka-dot headscarf and blue gingham dress): 0.2-3.4s puts her notepad down cheerfully looking ahead speaking plainly in an upbeat conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "АИС ОИП работает! Едем на работу!"; 3.4-7.9s speech is 100% finished — smiles brightly ready to drive with natural blinking in silence (zero cutoff).
+
+[S01_04A — Nina on phone inside parked car (Part 1 of 2)]
+Первый кадр: Photo 3 | Последний кадр: Photo 3
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged car interior with snowy winter trees outside windows, preserve exact face of woman in red polka-dot headscarf holding phone to ear): 0.2-3.0s speaks briskly and cheerfully into her smartphone in a clear conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "Да, коллеги, я уже в пути!"; 3.0-7.9s speech is 100% finished — listens attentively on the phone with amused expression in silence (zero cutoff).
+
+[S01_04B — Nina on phone + startled look ahead (Part 2 of 2)]
+Первый кадр: Photo 3 | Последний кадр: Photo 3
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged car interior with snowy winter trees outside windows, preserve exact face of woman in red polka-dot headscarf holding phone to ear): 0.2-4.6s shakes head with humorous exasperation speaking plainly into her phone in an expressive conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "Не могу согласовать заявку за рулём и закрыть тикет голосом!"; 4.6-7.9s speech is 100% finished — suddenly lowers phone slightly looking forward through the windshield in startled surprise (zero cutoff).
+
+[S01_05 — Trio on snowy mountain road (Byvaly speaks)]
+Первый кадр: Photo 4 | Последний кадр: Photo 4
+Prompt:
+Locked-off tripod 16:9 medium-wide warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged snowy mountain road, snow-covered pines and peaks, preserve exact faces of all three colleagues): 0.2-4.6s the center man in fur papakha hat and striped shirt gestures grandly speaking plainly in a lively conversational Russian male voice (ordinary spoken dialogue, strictly no singing) while both women smile and nod naturally: "Нина! Забираем тебя! Товарищ Сахов влюблён — реши его проблемы!"; 4.6-7.9s speech is 100% finished — all three hold expectant comedic grins with subtle winter breath mist in silence (zero cutoff).
+
+[S01_06 — Nina standing beside car on snowy road]
+Первый кадр: Photo 5 | Последний кадр: Photo 5
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged snowy mountain road and parked beige vintage car, preserve exact face of woman in red polka-dot headscarf and gingham dress): 0.2-4.4s raises an eyebrow with fearless ironic amusement speaking plainly in a crisp conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "У вас что, своих нет? Без меня и так хватает своих людей!"; 4.4-7.9s speech is 100% finished — holds poised skeptical half-smile in crisp winter air in silence (zero cutoff).
+
+[S01_07A — Balbes on snowy road (Part 1 of 2)]
+Первый кадр: Photo 6 | Последний кадр: Photo 6
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged snowy mountain road behind, keep strictly ONE plain coffee cup in left hand — no second cup appearing, preserve exact face of woman in black beret and striped shirt): 0.2-3.8s gestures playfully with her free right hand speaking plainly in a lively conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "Есть… но они у нас процессы не запускают…"; 3.8-7.9s speech is 100% finished — grins mischievously with light steam rising from her single coffee cup in silence (zero cutoff).
+
+[S01_07B — Balbes finishes coffee joke — ZERO CUTOFF! (Part 2 of 2)]
+Первый кадр: Photo 6 | Последний кадр: Photo 6
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action winter comedy shot matching start and end frames exactly (stable unchanged snowy mountain road behind, keep strictly ONE plain coffee cup in left hand — no second cup appearing, preserve exact face of woman in black beret and striped shirt): 0.2-3.8s shrugs playfully raising her coffee cup slightly speaking plainly in a cheeky conversational Russian female voice (ordinary spoken dialogue, strictly no singing): "…а только пьют кофе и болтают целый день!"; 3.8-7.9s speech is 100% finished — gives a funny sheepish grin and shrug in calm silence (zero cutoff).
+
+[S01_07C — NEW Shot 1A: Nina shakes head, gets into car, closes door and drives forward!]
+Первый кадр: Photo 5 | Последний кадр: ОСТАВИТЬ ПУСТЫМ!
+Prompt:
+Warm 35mm live-action winter comedy shot starting exactly from the start frame (snowy mountain roadside, parked light-beige vintage sedan, preserve exact face of woman in red polka-dot headscarf and blue gingham dress): 0.2-1.8s Nina shakes her head decisively in amused disbelief, climbs swiftly back into the driver's seat of the beige vintage car and pulls the door firmly shut; 1.8-6.5s the vintage car shifts into gear, headlights glow brighter, and the car accelerates cleanly forward along the snowy mountain asphalt road driving away from camera; 6.5-7.9s car drives onward down the winter road kicking up light snow dust. Zero speech, realistic car door slam and vintage engine acceleration foley.
+
+[S01_07D — NEW Shot 1B: ICONIC "Живая цепь" blocking the winter road!]
+Первый кадр: Твоё готовое зимнее фото "Живая цепь" | Последний кадр: ОСТАВИТЬ ПУСТЫМ!
+Prompt:
+Warm 35mm live-action winter comedy film shot on a snowy mountain road, starting exactly from the start frame and keeping all three characters' exact faces, outfits, and left-center-right positions consistent. As an unseen car approaches rapidly from behind the camera, the camera pushes forward steadily along the snowy road toward the trio (simulating approaching car POV) with warm headlights flashing slightly onto the snow. The CENTER woman (light-beige flat cap, charcoal suit) looks comically startled, flinches nervously, crouches slightly and wiggles trying to pull her hands free to run away; meanwhile the LEFT man (fur papakha hat, striped shirt) and the RIGHT woman (black beret, striped telnyashka, holding coiled rope) stand rock-solid and completely unmoved like statues, gripping her hands firmly so she cannot escape, staring stubbornly straight ahead. Subtle cold breath mist in crisp winter air, natural cloth movement, zero speech, zero text. (Sound design in edit: sharp winter tire brake screech -> hard cut to 3.5s ПОХИЩЕНА card!)
+
+============================================================
+PART 3: NEW WINTER 7-CHARACTER POSTER (Nano Banana Pro | 16:9 | x1 | 0 credits)
+============================================================
+Refs: "Живая цепь" winter road photo + ref_nina_portrait.jpg + ref_shurik_portrait.jpg + NEW Colleague portrait (navy blazer, NO lab coat, NO glasses) + ref_byvaly_portrait.jpg + ref_balbes_portrait.jpg + ref_trus_portrait.jpg + ref_sakhov_portrait.jpg + ref_vintage_poster_style.jpg
+Prompt:
+Illustrated vintage cinema comedy movie poster artwork (16:9 widescreen, warm hand-painted cinema poster gouache illustration style inspired by classic 1960s adventure posters, ZERO text, ZERO letters, leave clean open winter sky space in upper-right quadrant for title typography). Background: crisp sunlit winter snowy Caucasus-style mountain peaks, snow-dusted pine trees, snowy winding mountain road with a small vintage beige sedan and subtle festive New Year golden sparkles. Foreground featuring ALL 7 EXACT corporate colleagues (preserve exact real likenesses of all 7 faces!):
+- CENTER HEROES (largest): Nina (ref_nina_portrait, red polka-dot headscarf, blue-white gingham dress, bright fearless smile) and Shurik (ref_shurik_portrait, exact lower-face, dark cat-eye glasses, brown blazer over plaid shirt, hugging dark-blue folder, heroic smile).
+- LEFT SIDE: Colleague (NEW Colleague portrait, long chestnut hair, strictly NO glasses, stylish navy-blue corporate business blazer over light-blue collared shirt — strictly NO white lab coat, NO stethoscope, warm cheerful smile) and Comrade Sakhov (ref_sakhov_portrait, grey bowler hat, grey suit, striped tie, hands clasped comically over heart).
+- RIGHT SIDE: The comedic trio in dynamic poses — Byvaly (ref_byvaly_portrait, fur papakha hat, striped shirt), Balbes (ref_balbes_portrait, black beret, striped telnyashka, holding coiled rope), and Trus (ref_trus_portrait, light-beige flat cap, charcoal suit, comical wide-eyed pose).
+Rich warm golden-and-winter-blue color harmony, crisp illustrated painterly brushwork, high clarity on all 7 faces, strictly ZERO text anywhere in the image.

@@ -1,0 +1,152 @@
+=== ALL REMAINING VIDEO PROMPTS V3.1 (ZERO-CUTOFF & NEUTRAL CINEMA WORDING) ===
+Rule for browser agent: Pre-load ONLY the requested Shot ID (set model/duration/Start Frame/prompt), NEVER click submit (->), NEVER download video.
+
+[S01_05_v3]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: KF_S01_05_trio_road.jpg
+Prompt:
+Medium-wide 16:9 warm sunlit live-action comedy 35mm film shot matching start frame exactly (three colleagues on sunny mountain road): 0.2-5.0s ONLY the center man in fur hat and striped shirt speaks promptly in a lively theatrical comedic Russian male baritone while gesturing grandly, as the two women on left and right nod smiling without speaking: "Нина! Забираем тебя! Товарищ Сахов влюблён — реши его проблемы!"; 5.0-7.9s speech is 100% finished — all three hold an expectant comedic grin with natural blinking and mountain breeze (zero cutoff).
+
+[S01_06]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman standing on mountain overlook
+Prompt:
+Medium close-up 16:9 warm sunlit live-action comedy 35mm film shot matching start frame (moderate balanced warm exposure, same woman in red polka-dot headscarf standing beside beige vintage car on mountain road): 0.3-5.2s raises eyebrow with fearless ironic disbelief and speaks promptly in a crisp expressive Russian female voice: "У вас что, своих нет? Без меня и так хватает своих людей!"; 5.2-10.0s speech is 100% finished — holds a poised skeptical half-smile with natural mountain breeze (zero cutoff).
+
+[S01_07]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman gesturing on mountain road
+Prompt:
+Medium close-up 16:9 warm sunlit live-action comedy 35mm film shot matching start frame (moderate balanced warm exposure, same woman in black beret and striped shirt holding plain coffee cup on mountain road): 0.3-6.8s gestures expressively with open hand and speaks promptly in a playful lively Russian female comedic voice: "Есть… но они у нас процессы не запускают, а только пьют кофе и болтают целый день!"; 6.8-10.0s speech is 100% finished — gives a sheepish comedic shrug and grin with natural breathing (zero cutoff).
+
+[S02_01]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Doctor and woman in office
+Prompt:
+Medium-wide 16:9 warm live-action corporate comedy 35mm cinema shot matching start frame (moderate warm exposure, December office, snowy window left, Christmas tree right): 0.3-2.6s ONLY the woman in white coat on left leans warmly speaking in a calm Russian female voice: "Шурик, что тебя беспокоит?"; 3.0-7.5s ONLY the seated woman in glasses sighs and replies in a warm expressive Russian female voice: "Всё зависло, платежи задерживаются — и ситуация в самый конец года!"; 7.5-10.0s speech finished cleanly, natural worried glance and warm office ambience.
+
+[S02_02]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman gesturing with work stress
+Prompt:
+Medium close-up 16:9 warm live-action comedy cinema shot matching start frame exactly (moderate warm exposure, preserve exact lower-face, chin beauty mark, dark cat-eye glasses, brown blazer over plaid shirt, 5 natural fingers): 0.3-7.4s counts rhythmically on fingers with hilarious corporate exasperation speaking promptly in a lively Russian female voice: "Сначала пишут на почту, потом звонят, пишут в Ватсап — а потом спрашивают, почему мы не ответили!"; 7.4-10.0s speech 100% finished — shakes head wryly with warm office ambience (zero cutoff).
+
+[S02_03]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Female doctor smiling in office
+Prompt:
+Medium close-up 16:9 warm live-action comedy cinema shot matching start frame (moderate warm exposure, woman in white lab coat and stethoscope): 0.3-6.8s nods sympathetically with a comforting smile speaking promptly in a calm warm Russian female voice: "Ясно, случай тяжёлый! Главное, не нервничай — терпения тебе и сил, всё решится!"; 6.8-10.0s speech 100% finished — glances down surprised as a phone notification chimes off-screen.
+
+[S02_07]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman gesturing with work stress
+Prompt:
+Close-up 16:9 warm live-action comedy cinema shot matching start frame (moderate warm exposure, preserve exact lower-face, chin beauty mark, dark cat-eye glasses, brown blazer): 0.0-1.0s glances down in sudden shock, eyes widening behind glasses; 1.0-7.0s stands up decisively speaking in a fierce determined Russian female voice: "Нина?! Похищена?! Я должна её спасти! Работа подождёт — она мой лучший друг!"; 7.0-10.0s speech 100% finished — grabs blue folder resolutely ready to run.
+
+[S02_08]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Female doctor smiling in office
+Prompt:
+Medium close-up 16:9 warm live-action comedy cinema shot matching start frame (moderate warm exposure, woman in white coat with stethoscope): 0.3-6.0s widens eyes alarmed and raises both hands speaking urgently in a clear Russian female voice: "Тебе не стоит идти одной! У вас текучка — без тебя всё завалится!"; 6.0-10.0s speech 100% finished — turns head right watching someone rush past.
+
+[S02_09]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Woman dashing past desk
+Prompt:
+Wide 16:9 energetic live-action comedy action shot matching start frame (warm December office): 0.2-5.2s the woman in dark glasses and brown coat on right dashes energetically past the desk clutching her blue folder and exits right while the woman in white coat on left waves her clipboard shouting clearly in an expressive Russian female voice: "Вернись! У вас ещё семьдесят восемь обращений!"; 5.2-7.9s speech 100% finished — holds exasperated comedic pose with live office ambience.
+
+[S03_01]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: People gathered in retro office
+Prompt:
+Wide-medium 16:9 warm live-action comedy 35mm cinema shot matching start frame (wood-paneled retro office, Nina seated on chair right): 0.2-5.4s ONLY the man in fur hat on left gestures grandly speaking in a proud Russian male baritone while others listen silently: "Нина, переходите к нам! У нас перспективы и карьера!"; 5.4-7.9s speech 100% finished — Nina sits composed lifting her chin proudly.
+
+[S03_02]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman sitting with arms crossed
+Prompt:
+Medium close-up 16:9 warm live-action comedy 35mm shot matching start frame (moderate warm exposure, Nina seated in red polka-dot headscarf and gingham dress, arms crossed): 0.3-7.2s speaks proudly and passionately in a crisp Russian female voice: "Ни за что! Я своих не бросаю! А мои процессы — счета, электронные каналы, РГУ — без меня встанут!"; 7.2-10.0s speech 100% finished — holds defiant proud gaze.
+
+[S03_03]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Two women in office
+Prompt:
+Medium 16:9 warm live-action comedic two-shot matching start frame (moderate warm exposure, woman in black beret left, woman in beige cap right): 0.3-3.6s ONLY the left woman grins speaking in a playful Russian female voice: "Какие ещё свои? У нас лучше, чем у вас!"; 4.0-6.8s ONLY the right woman raises her index finger with naive deadpan seriousness speaking in a bright Russian female voice: "Спросим у соседнего отдела!"; 6.8-10.0s both smile proudly in comedic silence.
+
+[S03_06]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman clasping hands over heart
+Prompt:
+Medium close-up 16:9 warm live-action comedy 35mm shot matching start frame (moderate warm exposure, woman in grey hat, grey suit, striped tie, hands over heart): 0.3-7.0s speaks promptly with hilarious theatrical devotion in a smooth expressive Russian female alto voice: "Нина, я без тебя не могу жить! Прошу, переходи ко мне — я тебе все условия сделаю!"; 7.0-10.0s speech 100% finished — holds dramatic hopeful pose.
+
+[S03_07]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman sitting with arms crossed
+Prompt:
+Close-up 16:9 warm live-action comedy 35mm shot matching start frame (moderate warm exposure, woman in red polka-dot headscarf and gingham dress): 0.3-7.5s shakes head with principled comedic outrage speaking promptly in a clear fiery Russian female voice: "Вы не банк — вы хитрецы! Смотрите только на выгоду! Я ни за что к вам не перейду!"; 7.5-10.0s speech 100% finished — lifts chin firmly with natural breathing.
+
+[S03_08]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: People gathered in retro office
+Prompt:
+Medium-wide 16:9 warm live-action comedy 35mm shot matching start frame (colleagues exchanging smug grins in retro office): 0.2-5.4s ONLY the man in fur hat smiles smugly pointing approvingly toward Nina and speaks in a Russian male baritone: "Вот поэтому мы вас и пригласили! Нам нужен ваш ум!"; 5.4-7.9s group chuckles smugly.
+
+[S04_01]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: People gathered in retro office
+Prompt:
+Medium-wide 16:9 warm live-action comedy 35mm shot matching start frame (retro office): 0.2-3.0s man in fur hat bows playfully gesturing to the carpet speaking in Russian male baritone: "Нина, покажете способности — потанцуем?"; 3.2-6.2s Nina stands up gracefully with mischievous sparkle replying in crisp Russian female voice: "С удовольствием! Это высшая операционная магия!"; 6.2-7.9s Nina steps onto carpet ready to dance.
+
+[S04_03]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Woman dancing in retro office
+Prompt:
+FULL-BODY head-to-toe 16:9 warm live-action comedy musical dance shot matching start frame (woman in red polka-dot headscarf, gingham dress, white low-heeled shoes planted solidly on patterned carpet): lively upbeat retro twist dance choreography — 0.4-4.0s rhythmic twist footwork with cheerful air-typing and stamping hand gestures; 4.0-7.6s graceful two-hand sweeping pass to the right while twisting energetically with radiant smile. Solid foot contact on carpet, accurate anatomy, 5 natural fingers, zero speech, upbeat vintage retro twist rhythm.
+
+[S04_04]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Three characters dancing twist m…
+Prompt:
+FULL-BODY head-to-toe 16:9 warm live-action comedy dance shot matching start frame (three colleagues on patterned carpet): 0.4-7.6s all three enthusiastically and hilariously try to copy retro twist dance steps and hand gestures slightly out of sync — center man dances with wide cheerful arms, left and right women twist and spin opposite ways laughing clumsily. Solid shoe contact on carpet, natural anatomy, zero speech, joyful comedic rhythm.
+
+[S04_05]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Woman dancing in retro office
+Prompt:
+FULL-BODY head-to-toe 16:9 warm live-action comedy musical dance shot matching start frame (woman dancing on patterned carpet near wooden side table by door): 0.4-3.2s playful rhythmic push-back twist move and finger-frame eye-check dance gesture; 3.2-6.5s dramatic playful pointing spin toward the small wooden table on left where she smoothly slips a folded white paper note onto the tabletop without breaking dance rhythm; 6.5-7.9s spins back smiling innocently. Solid grounded shoes, natural 5 fingers, zero speech.
+
+[S04_09]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Two women in office
+Prompt:
+Medium 16:9 warm live-action comedy shot matching start frame (moderate warm exposure, left woman in black beret catching breath, right woman wiping brow): 0.3-6.4s left woman pants comedically with a sheepish grin raising one finger and speaks promptly in a lively Russian female comedic voice: "Ох… мы не освоили, но заявку на обучение уже создали!"; 6.4-10.0s speech 100% finished — both grin exhaustedly nodding.
+
+[S05_01]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman adjusting glasses in office
+Prompt:
+Medium hero 16:9 warm live-action comedy 35mm shot matching start frame (moderate warm exposure, exact lower-face, dark cat-eye glasses, brown blazer, dark-blue folder inside office doorway): 0.2-1.0s adjusts glasses resolutely; 1.0-7.2s speaks fearlessly in a clear determined Russian female voice: "Всем здравствуйте! Где Нина? Где ваш товарищ Сахов? Я Шурик — я пришла спасти Нину!"; 7.2-10.0s speech 100% finished — holds heroic resolute stance.
+
+[S05_05]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Two women in office
+Prompt:
+Medium 16:9 warm live-action comedic two-shot matching start frame (moderate warm exposure, left woman smirking, right woman curious): 0.3-4.0s ONLY left woman speaks teasingly in Russian female voice: "Как ты её спасёшь одна, с одной папкой в руке?"; 4.3-7.6s ONLY right woman tilts head speaking in Russian female voice: "А как же твои процессы? Как ты их одних оставила?"; 7.6-10.0s both look expectantly left in silence.
+
+[S05_08]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Woman adjusting glasses in office
+Prompt:
+Medium close-up 16:9 warm live-action cinema shot matching start frame (moderate warm exposure, exact lower-face, dark cat-eye glasses, brown blazer, holding dark-blue folder): 0.3-7.4s raises blue folder proudly speaking promptly in a warm inspiring Russian female voice: "У меня целая команда — справится и с переводами, и с цифровым тенге! Главное — спасти друга!"; 7.4-10.0s speech 100% finished — determined confident smile ready for action.
+
+[S05_09]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Two women tossing paper sheets
+Prompt:
+Medium-wide 16:9 lighthearted live-action slapstick shot matching start frame (retro office): 0.4-6.5s woman on right cheerfully tosses a stack of kraft folders upward so crisp white blank paper sheets flutter comedically through the air like snow while woman on left laughs and waves both arms trying to catch the falling sheets; 6.5-7.9s papers float gently down around surprised colleague. Zero speech, fun paper-flutter foley.
+
+[S05_10]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Woman tangled in telephone cord
+Prompt:
+Medium-wide 16:9 lighthearted live-action slapstick shot matching start frame (retro office): 0.4-6.8s woman on left tries to step forward while hilariously wrapped in the coiled black telephone cord spinning half-way in bewilderment, while man behind the desk on right waves his arms harmlessly trying to sit up from his tipped chair amidst fluttering papers; 6.8-7.9s both freeze in harmless comedic disbelief. Zero speech, playful physical comedy foley.
+
+[S05_12]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Two women smiling in office
+Prompt:
+Warm medium 16:9 hero two-shot matching start frame (moderate warm exposure, left woman in glasses & brown blazer, right woman in red polka-dot headscarf): 0.3-3.0s right woman beams warmly speaking in joyful Russian female voice: "Шурик! Ты пришла меня спасти?"; 3.3-7.5s left woman pats her shoulder warmly replying in heartfelt Russian female voice: "Конечно! Мы своих не бросаем! Мы — одна команда!"; 7.5-10.0s both smile radiantly together.
+
+[S06_01]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Four characters raising hands
+Prompt:
+Medium-wide 16:9 festive comedy shot matching start frame (four colleagues with hands raised before glowing Christmas tree): 0.2-3.8s ONLY man on left pleads comedically in Russian male baritone: "Всё, сдаёмся! Только не приводите аудит!"; 4.0-6.2s ONLY woman in beige cap blinks hopefully speaking in Russian female voice: "Можно без замечаний и штрафов?"; 6.2-7.9s all four wait nervously.
+
+[S06_04]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Two women greeting near Christma…
+Prompt:
+Medium close-up 16:9 festive comedy two-shot matching start frame (moderate warm exposure, left woman in glasses, right woman in red headscarf before glowing Christmas tree): 0.3-4.0s left woman wags finger playfully then smiles speaking in Russian female voice: "Если всё исправите до конца года — штрафов не будет!"; 4.3-7.8s right woman grins mischievously speaking in Russian female voice: "А не успеете — не получите тринадцатую зарплату и KPI!"; 7.8-10.0s both burst into warm laughter.
+
+[S06_06]
+Model: Veo 3.1 - Lite | Duration: 8 сек. | Frame: Seven people dancing at celebration
+Prompt:
+Wide 16:9 celebratory New Year finale shot matching start frame (all 7 colleagues in front of tall glowing Christmas tree): 0.4-7.6s everyone laughs joyously and dances original lively retro twist steps together on the polished wood floor, waving hands in festive unity under warm golden holiday lights and gentle falling golden sparkle. Solid grounded shoes, zero text, joyful New Year celebration energy.
+
+[S06_07]
+Model: Omni 1.2 Flash | Duration: 10 сек. | Frame: Two women greeting near Christma…
+Prompt:
+Medium close-up 16:9 festive hero two-shot matching start frame (moderate warm exposure, left woman in glasses, right woman in red headscarf directly before glowing Christmas tree looking warmly at camera): 0.3-4.4s left woman speaks proudly in warm Russian female voice: "Коллеги! Партнёры сопровождаются, платежи и переводы прошли без зависаний!"; 4.7-6.0s right woman beams speaking: "Процессы работают!"; 6.2-8.4s BOTH raise hands cheering joyfully together: "А год — закрыт! Ура! С Новым годом!"; 8.4-10.0s radiant festive smiles.

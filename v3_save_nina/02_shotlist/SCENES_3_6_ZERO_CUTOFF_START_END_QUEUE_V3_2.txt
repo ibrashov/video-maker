@@ -1,0 +1,260 @@
+=== BCC CORPORATE FILM V3.2 — SCENES 3, 4, 5, 6 VIDEO QUEUE ===
+RULES APPLIED (per Director Approval 2026-11-29):
+1. START FRAME + END FRAME (Первый кадр + Последний кадр) on EVERY clip to lock both faces AND background!
+2. ZERO CUTOFF: Every clip has <= 10-12 words max; speech starts at 0.2s and finishes by 4.0-4.8s, leaving 3+ sec clean silent tail. All long lines are split into Part A + Part B!
+3. BACKGROUND LOCK: Locked-off tripod camera, unchanging retro office / festive hall background, no morphing, no extra people.
+4. PRODUCTION ORDER:
+   - Step 1 (NOW): Generate Scenes 3, 4, 5, 6 in Flow.
+   - Step 2 (NEXT): Redo Scene 1 in a WINTER snowy mountain location.
+   - Step 3 (FINAL): Create new WINTER 7-character poster; extend opening poster by +1s so Narrator finishes 100%; extend all text cards (ПОХИЩЕНА, WhatsApp, SOS) to 3.2-3.5s!
+
+NOTE ON MODEL IN FLOW:
+- Use "Veo 3.1 - Lite | 8 сек. | x1" (or x2 if you want 2 takes to pick the best) — supports BOTH Первый кадр + Последний кадр!
+- For any Part B clip, you may put EITHER the same clean keyframe in both slots OR the extracted last frame of Part A as Первый кадр and the clean keyframe as Последний кадр (putting the clean keyframe as Последний кадр pulls the face 100% back to reference!).
+
+============================================================
+SCENE 3 — ШТАБ ПОХИТИТЕЛЕЙ (9 клипов, 0 обрезанных слов)
+============================================================
+
+[S03_01]
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: People gathered in retro office
+Последний кадр: People gathered in retro office
+Prompt:
+Locked-off tripod 16:9 medium-wide warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged wood-paneled retro office background, green desk lamp, white winter window light left, zero background morphing, preserve exact faces): 0.2-4.2s ONLY the man in fur hat on left gestures warmly speaking promptly in a proud Russian male baritone while the three women listen silently: "Нина, переходите к нам! У нас перспективы и карьера!"; 4.2-7.9s speech is 100% finished — calm natural reactions, Nina lifts her chin proudly in silence (zero cutoff).
+
+[S03_02A] (Часть 1 из 2 — Нина)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman sitting with arms crossed
+Последний кадр: Woman sitting with arms crossed
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, green lamp right, window left, preserve exact facial structure of woman in red polka-dot headscarf and blue-white gingham dress): 0.2-3.2s gives a firm composed nod with subtle natural expression speaking promptly in a clear Russian female voice: "Ни за что! Я своих не бросаю!"; 3.2-7.9s speech is 100% finished — holds steady proud gaze with natural blinking in silence (zero cutoff).
+
+[S03_02B] (Часть 2 из 2 — Нина)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman sitting with arms crossed
+Последний кадр: Woman sitting with arms crossed
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, green lamp right, window left, preserve exact facial structure of woman in red polka-dot headscarf and blue-white gingham dress): 0.2-4.8s speaks promptly and clearly with subtle confident expression in a crisp Russian female voice: "А мои процессы — счета, электронные каналы, РГУ — без меня встанут!"; 4.8-7.9s speech is 100% finished — holds poised defiant gaze with calm breathing in silence (zero cutoff).
+
+[S03_03A] (Часть 1 из 2 — Балбес слева)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women in office
+Последний кадр: Two women in office
+Prompt:
+Locked-off tripod 16:9 medium two-shot warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, green lamp right, window left, preserve exact faces of both women): 0.2-3.8s ONLY the left woman in black beret and striped shirt smiles playfully speaking promptly in a lively Russian female voice while the right woman listens silently: "Какие ещё свои? У нас лучше, чем у вас!"; 3.8-7.9s speech is 100% finished — left woman grins proudly in calm silence (zero cutoff).
+
+[S03_03B] (Часть 2 из 2 — Тупой справа)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women in office
+Последний кадр: Two women in office
+Prompt:
+Locked-off tripod 16:9 medium two-shot warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, green lamp right, window left, preserve exact faces of both women): 0.2-3.0s ONLY the right woman in beige cap and grey suit holds up her index finger with naive deadpan seriousness speaking promptly in a bright Russian female voice while the left woman smiles silently: "Спросим у соседнего отдела!"; 3.0-7.9s speech is 100% finished — both hold a proud comedic pause with natural blinking in silence (zero cutoff).
+
+[S03_06A] (Часть 1 из 2 — Товарищ Сахов)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman clasping hands over heart
+Последний кадр: Woman clasping hands over heart
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action office dialogue shot matching start and end frames exactly (stable unchanged wood-paneled background with softly blurred green lamp left, preserve exact face and facial mole of woman in grey bowler hat, grey suit and striped tie): 0.2-3.5s speaks plainly in a normal conversational Russian female voice (ordinary spoken dialogue, strictly no singing, no background music) with earnest expression: "Нина, я без тебя не могу жить!"; 3.5-7.9s speech is 100% finished — holds quiet hopeful gaze with natural blinking in silent room (zero cutoff).
+
+[S03_06B] (Часть 2 из 2 — Товарищ Сахов)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman clasping hands over heart
+Последний кадр: Woman clasping hands over heart
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action office dialogue shot matching start and end frames exactly (stable unchanged wood-paneled background with softly blurred green lamp left, preserve exact face and facial mole of woman in grey bowler hat, grey suit and striped tie): 0.2-4.4s leans slightly forward speaking plainly in a normal conversational Russian female voice (ordinary spoken dialogue, strictly no singing, no background music): "Прошу, переходи ко мне — я тебе все условия сделаю!"; 4.4-7.9s speech is 100% finished — holds diplomatic hopeful smile in silent room (zero cutoff).
+
+[S03_07A] (Часть 1 из 2 — Нина)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman sitting with arms crossed
+Последний кадр: Woman sitting with arms crossed
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, green lamp right, window left, preserve exact face of woman in red polka-dot headscarf and gingham dress): 0.2-4.2s shakes head calmly with principled ironic firmness speaking promptly in a crisp Russian female voice: "Вы не банк — вы хитрецы! Смотрите только на выгоду!"; 4.2-7.9s speech is 100% finished — holds steady unimpressed gaze in silence (zero cutoff).
+
+[S03_07B] (Часть 2 из 2 — Нина)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman sitting with arms crossed
+Последний кадр: Woman sitting with arms crossed
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, green lamp right, window left, preserve exact face of woman in red polka-dot headscarf and gingham dress): 0.2-3.4s lifts chin resolutely with subtle proud smile speaking promptly in a clear Russian female voice: "Я ни за что к вам не перейду!"; 3.4-7.9s speech is 100% finished — holds composed fearless gaze with natural blinking in silence (zero cutoff).
+
+[S03_08]
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: People gathered in retro office
+Последний кадр: People gathered in retro office
+Prompt:
+Locked-off tripod 16:9 medium-wide warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, zero morphing, preserve exact faces): 0.2-4.4s ONLY the man in fur hat on left nods knowingly with a smug grin gesturing politely toward Nina and speaks promptly in a Russian male baritone while others smile silently: "Вот поэтому мы вас и пригласили! Нам нужен ваш ум!"; 4.4-7.9s speech is 100% finished — group smiles smugly in calm silence (zero cutoff).
+
+============================================================
+SCENE 4 — ТАНЕЦ НИНЫ И ЗАПИСКА SOS (6 клипов)
+============================================================
+
+[S04_01A] (Бывалый приглашает на танец)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: People gathered in retro office
+Последний кадр: People gathered in retro office
+Prompt:
+Locked-off tripod 16:9 medium-wide warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, zero morphing, preserve exact faces): 0.2-3.6s ONLY the man in fur hat on left gives a playful polite bow gesturing toward the carpet speaking promptly in a cheerful Russian male baritone: "Нина, покажете способности — потанцуем?"; 3.6-7.9s speech is 100% finished — everyone smiles expectantly toward Nina in silence (zero cutoff).
+
+[S04_01B] (Нина отвечает крупно)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman sitting with arms crossed
+Последний кадр: Woman sitting with arms crossed
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact face of woman in red polka-dot headscarf and gingham dress): 0.2-3.8s smiles with a clever mischievous sparkle speaking promptly in a lively Russian female voice: "С удовольствием! Это высшая операционная магия!"; 3.8-7.9s speech is 100% finished — holds playful confident smile ready to rise in silence (zero cutoff).
+
+[S04_03] (Танец Нины — Часть 1, без речи)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman dancing in retro office
+Последний кадр: Woman dancing in retro office
+Prompt:
+Locked-off tripod FULL-BODY 16:9 warm 35mm live-action comedy dance shot matching start and end frames exactly (stable unchanged wood-paneled retro office background, green lamp, patterned carpet, preserve exact face and red polka-dot headscarf, white shoes planted solidly on carpet): 0.3-7.6s joyful upbeat retro twist dance footwork with cheerful air-typing and stamping hand moves, graceful sweeping arm pass and radiant smile, returning smoothly to start pose. Zero speech, accurate 5 fingers, solid shoe contact on carpet.
+
+[S04_04] (Троица повторяет танец — без речи)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Three characters dancing twist m…
+Последний кадр: Three characters dancing twist m…
+Prompt:
+Locked-off tripod FULL-BODY 16:9 warm 35mm live-action comedy dance shot matching start and end frames exactly (stable unchanged retro office background, patterned carpet, preserve exact faces of all three colleagues): 0.3-7.6s all three enthusiastically and clumsily copy retro twist steps slightly out of sync — center man dances with cheerful wide arms, left and right women twist opposite ways laughing lightly, returning smoothly to end pose. Solid shoe contact on carpet, zero speech.
+
+[S04_05] (Танец Нины + подкладывает записку — без речи)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman dancing in retro office
+Последний кадр: Woman dancing in retro office
+Prompt:
+Locked-off tripod FULL-BODY 16:9 warm 35mm live-action comedy dance shot matching start and end frames exactly (stable unchanged retro office background, wooden desk right, patterned carpet, preserve exact face of woman in red polka-dot headscarf): 0.3-3.5s playful rhythmic twist dance moves with bright smile; 3.5-6.2s smoothly leans near the wooden table placing a small folded white paper note onto the tabletop without breaking dance rhythm; 6.2-7.8s twists back to center smiling innocently. Solid grounded shoes, zero speech.
+
+[S04_09] (Балбес и Тупой переводят дух)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women in office
+Последний кадр: Two women in office
+Prompt:
+Locked-off tripod 16:9 medium two-shot warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces of both women): 0.2-4.6s ONLY the left woman in black beret catches her breath with a sheepish grin raising one finger and speaks promptly in a playful Russian female voice while the right woman nods smiling: "Ох… мы не освоили, но заявку на обучение уже создали!"; 4.6-7.9s speech is 100% finished — both grin tiredly in calm silence (zero cutoff).
+
+============================================================
+SCENE 5 — СПАСЕНИЕ И СУМАТОХА (10 клипов, 0 обрезанных слов)
+============================================================
+
+[S05_01A] (Шурик входит — Часть 1)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman adjusting glasses in office
+Последний кадр: Woman adjusting glasses in office
+Prompt:
+Locked-off tripod 16:9 medium warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office doorway background, preserve exact lower-face, chin beauty mark, dark cat-eye glasses, brown blazer, dark-blue folder): 0.2-0.9s calmly adjusts glasses; 0.9-4.2s speaks promptly and clearly in a resolute Russian female voice: "Всем здравствуйте! Где Нина? Где ваш товарищ Сахов?"; 4.2-7.9s speech is 100% finished — holds steady determined gaze in silence (zero cutoff).
+
+[S05_01B] (Шурик — Часть 2)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman adjusting glasses in office
+Последний кадр: Woman adjusting glasses in office
+Prompt:
+Locked-off tripod 16:9 medium warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office doorway background, preserve exact lower-face, chin beauty mark, dark cat-eye glasses, brown blazer, dark-blue folder): 0.2-3.4s holds blue folder proudly with calm heroic smile speaking promptly in a clear determined Russian female voice: "Я Шурик — я пришла спасти Нину!"; 3.4-7.9s speech is 100% finished — holds resolute confident stance in silence (zero cutoff).
+
+[S05_05A] (Балбес слева — Часть 1)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women in office
+Последний кадр: Two women in office
+Prompt:
+Locked-off tripod 16:9 medium two-shot warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces of both women): 0.2-4.2s ONLY the left woman in black beret smirks playfully speaking promptly in a teasing Russian female voice while the right woman listens silently: "Как ты её спасёшь одна, с одной папкой в руке?"; 4.2-7.9s speech is 100% finished — left woman grins skeptically in silence (zero cutoff).
+
+[S05_05B] (Тупой справа — Часть 2)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women in office
+Последний кадр: Two women in office
+Prompt:
+Locked-off tripod 16:9 medium two-shot warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces of both women): 0.2-4.2s ONLY the right woman in beige cap tilts her head curiously speaking promptly in a bright Russian female voice while the left woman nods silently: "А как же твои процессы? Как ты их одних оставила?"; 4.2-7.9s speech is 100% finished — both look expectantly left in calm silence (zero cutoff).
+
+[S05_08A] (Шурик — Часть 1)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman adjusting glasses in office
+Последний кадр: Woman adjusting glasses in office
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact lower-face, chin beauty mark, dark cat-eye glasses, brown blazer, dark-blue folder): 0.2-4.8s speaks warmly and proudly with steady eye contact in an inspiring Russian female voice: "У меня целая команда — справится и с переводами, и с цифровым тенге!"; 4.8-7.9s speech is 100% finished — holds warm confident smile in silence (zero cutoff).
+
+[S05_08B] (Шурик — Часть 2)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman adjusting glasses in office
+Последний кадр: Woman adjusting glasses in office
+Prompt:
+Locked-off tripod 16:9 medium close-up warm 35mm live-action comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact lower-face, chin beauty mark, dark cat-eye glasses, brown blazer, dark-blue folder): 0.2-2.6s raises her dark-blue folder slightly with a warm resolute smile speaking promptly in a clear Russian female voice: "Главное — спасти друга!"; 2.6-7.9s speech is 100% finished — holds heroic confident smile in calm silence (zero cutoff).
+
+[S05_09] (Разлетаются бумаги — без речи)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women tossing paper sheets
+Последний кадр: Two women tossing paper sheets
+Prompt:
+Locked-off tripod 16:9 medium-wide warm 35mm live-action slapstick comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces of both women): 0.3-6.5s right woman cheerfully tosses crisp blank white paper sheets upward so papers flutter playfully through the air like snow while left woman laughs and waves hands catching falling sheets; 6.5-7.8s papers drift softly down. Zero speech, crisp paper-flutter foley.
+
+[S05_10] (Шнур и стул — без речи)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Woman tangled in telephone cord
+Последний кадр: Woman tangled in telephone cord
+Prompt:
+Locked-off tripod 16:9 medium-wide warm 35mm live-action slapstick comedy shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces): 0.3-6.8s left woman steps awkwardly while humorously tangled in the coiled black telephone cord looking bewildered, while the man on right waves his arms harmlessly from his tipped chair amidst drifting papers; 6.8-7.8s both pause in comedic disbelief. Zero speech, playful foley.
+
+[S05_12A] (Воссоединение — Нина справа)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women smiling in office
+Последний кадр: Two women smiling in office
+Prompt:
+Locked-off tripod 16:9 warm medium two-shot 35mm live-action shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces of both women — left woman in dark cat-eye glasses and brown blazer, right woman in red polka-dot headscarf): 0.2-3.2s ONLY the right woman beams joyfully speaking promptly in a warm Russian female voice: "Шурик! Ты пришла меня спасти?"; 3.2-7.9s speech is 100% finished — both smile warmly at each other in silence (zero cutoff).
+
+[S05_12B] (Воссоединение — Шурик слева)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women smiling in office
+Последний кадр: Two women smiling in office
+Prompt:
+Locked-off tripod 16:9 warm medium two-shot 35mm live-action shot matching start and end frames exactly (stable unchanged retro office background, preserve exact faces of both women — left woman in dark cat-eye glasses and brown blazer, right woman in red polka-dot headscarf): 0.2-4.2s ONLY the left woman places a warm reassuring hand on her friend's shoulder speaking promptly in a heartfelt Russian female voice: "Конечно! Мы своих не бросаем! Мы — одна команда!"; 4.2-7.9s speech is 100% finished — both beam radiantly together in calm silence (zero cutoff).
+
+============================================================
+SCENE 6 — НОВОГОДНИЙ ФИНАЛ (7 клипов, 0 обрезанных слов)
+============================================================
+
+[S06_01A] (Сдача — Бывалый слева)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Four characters raising hands
+Последний кадр: Four characters raising hands
+Prompt:
+Locked-off tripod 16:9 festive medium-wide 35mm live-action comedy shot matching start and end frames exactly (stable unchanged festive hall background with glowing Christmas tree, preserve exact faces of all four colleagues): 0.2-3.8s ONLY the man on left keeps hands raised pleading comedically in a Russian male baritone while the other three stay silent: "Всё, сдаёмся! Только не приводите аудит!"; 3.8-7.9s speech is 100% finished — all four hold nervous comedic smiles in silence (zero cutoff).
+
+[S06_01B] (Сдача — Тупой)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Four characters raising hands
+Последний кадр: Four characters raising hands
+Prompt:
+Locked-off tripod 16:9 festive medium-wide 35mm live-action comedy shot matching start and end frames exactly (stable unchanged festive hall background with glowing Christmas tree, preserve exact faces of all four colleagues): 0.2-3.4s ONLY the woman in beige cap and grey suit blinks hopefully with hands raised speaking promptly in a bright Russian female voice while the others stay silent: "Можно без замечаний и штрафов?"; 3.4-7.9s speech is 100% finished — all four wait hopefully in calm silence (zero cutoff).
+
+[S06_04A] (Условие — Шурик слева)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women greeting near Christma…
+Последний кадр: Two women greeting near Christma…
+Prompt:
+Locked-off tripod 16:9 festive medium close-up two-shot 35mm live-action comedy shot matching start and end frames exactly (stable unchanged glowing Christmas tree background, preserve exact faces — left woman in dark cat-eye glasses and brown blazer, right woman in red polka-dot headscarf): 0.2-4.2s ONLY the left woman smiles playfully raising one finger speaking promptly in a clear Russian female voice while right woman smiles silently: "Если всё исправите до конца года — штрафов не будет!"; 4.2-7.9s speech is 100% finished — both hold warm playful smiles in silence (zero cutoff).
+
+[S06_04B] (Условие — Нина справа)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women greeting near Christma…
+Последний кадр: Two women greeting near Christma…
+Prompt:
+Locked-off tripod 16:9 festive medium close-up two-shot 35mm live-action comedy shot matching start and end frames exactly (stable unchanged glowing Christmas tree background, preserve exact faces — left woman in dark cat-eye glasses and brown blazer, right woman in red polka-dot headscarf): 0.2-4.4s ONLY the right woman grins mischievously speaking promptly in a lively Russian female voice while left woman chuckles silently: "А не успеете — не получите тринадцатую зарплату и KPI!"; 4.4-7.9s speech is 100% finished — both share a warm laugh in calm silence (zero cutoff).
+
+[S06_06] (Общий новогодний танец всех 7 героев — без речи)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Seven people dancing at celebration
+Последний кадр: Seven people dancing at celebration
+Prompt:
+Locked-off tripod 16:9 wide celebratory New Year finale 35mm live-action shot matching start and end frames exactly (stable unchanged festive hall background with tall glowing Christmas tree, warm golden holiday lights, gentle golden sparkles, preserve exact faces of all 7 colleagues): 0.3-7.6s everyone laughs joyously and dances upbeat retro twist steps together on the polished wood floor waving hands in festive unity. Solid grounded shoes, zero text, zero speech.
+
+[S06_07A] (Финальное поздравление — Часть 1, Шурик слева)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women greeting near Christma…
+Последний кадр: Two women greeting near Christma…
+Prompt:
+Locked-off tripod 16:9 festive medium close-up hero two-shot 35mm live-action shot matching start and end frames exactly (stable unchanged glowing Christmas tree background, preserve exact faces — left woman in dark cat-eye glasses and brown blazer, right woman in red polka-dot headscarf looking warmly at camera): 0.2-4.6s ONLY the left woman smiles proudly at camera speaking promptly in a warm Russian female voice while right woman beams silently: "Коллеги! Партнёры сопровождаются, платежи и переводы прошли без зависаний!"; 4.6-7.9s speech is 100% finished — both smile warmly at camera in silence (zero cutoff).
+
+[S06_07B] (Финальное поздравление — Часть 2, Нина + Вместе)
+Model: Veo 3.1 - Lite | 8 сек. | x1 (или x2)
+Первый кадр: Two women greeting near Christma…
+Последний кадр: Two women greeting near Christma…
+Prompt:
+Locked-off tripod 16:9 festive medium close-up hero two-shot 35mm live-action shot matching start and end frames exactly (stable unchanged glowing Christmas tree background, preserve exact faces — left woman in dark cat-eye glasses and brown blazer, right woman in red polka-dot headscarf looking warmly at camera): 0.2-1.8s right woman beams speaking clearly: "Процессы работают!"; 2.0-4.6s BOTH raise hands cheering joyfully together in Russian: "А год — закрыт! Ура! С Новым годом!"; 4.6-7.9s speech is 100% finished — both wave and hold radiant festive New Year smiles at camera in silence (zero cutoff).

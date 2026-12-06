@@ -1,0 +1,22 @@
+========================================================================
+GOOGLE FLOW (BCC_2026_SAVE_NINA_V3) — ГОТОВАЯ ОЧЕРЕДЬ (x1, Veo 3.1 - Lite)
+Настройки: Видео -> Кадры -> Veo 3.1 - Lite -> 720p -> 8 сек. -> 16:9 -> x1
+ВАЖНО: Ждать 100% завершения текущего видео перед запуском следующего!
+========================================================================
+
+--- СЦЕНА 1 (осталось 5 видео; S01_02 уже готов и утверждён!) ---
+
+[S01_03] Первый кадр: KF_S01_03_nina_car.jpg  ->  Сохранить как: S01_03_raw.mp4
+Medium close-up 16:9 1960s comedy 35mm film shot matching start frame (same woman face, red polka-dot headscarf, gingham dress, stationary parked beige car): 0.0-0.6s gentle smile looking at open kraft folder; 0.6-6.3s checks items with pen and looks up cheerfully speaking in a warm lively Russian female voice with crisp lip-sync: "Так… комиссии проверены, карточки и сейфы учтены, АИС ОИП работает! Едем на работу!"; 6.3-7.9s closes folder with bright satisfied smile and natural breathing.
+
+[S01_04] Первый кадр: Woman holding phone in car (KF_S01_04_nina_phone.jpg)  ->  S01_04_raw.mp4
+Close-up 16:9 1960s comedy 35mm film shot matching start frame (same woman in stationary beige car holding dark phone to right ear with 5 natural fingers): 0.5-6.5s speaks in a lively playful exasperated Russian female voice with crisp lip-sync: "Да, коллеги, я в пути! Не могу согласовать заявку за рулём и закрыть тикет голосом!"; 6.5-7.9s lowers phone slightly as eyes widen spotting people ahead on the road.
+
+[S01_05] Первый кадр: KF_S01_05_trio_road.jpg  ->  S01_05_raw.mp4
+Medium-wide 16:9 1960s comedy 35mm film shot matching start frame (three characters on sunny mountain road): 0.5-6.4s ONLY the center man in fur papakha and striped shirt speaks in a rich theatrical comedic Russian male baritone while gesturing grandly, as the two women on left and right nod eagerly without speaking: "Нина! Нам срочно нужно тебя похитить! Товарищ Сахов влюблён — помоги решить проблемы!"; 6.4-7.9s all three hold an expectant comedic grin.
+
+[S01_06] Первый кадр: Woman standing on mountain overlook (KF_S01_06_nina_road.jpg)  ->  S01_06_raw.mp4
+Medium close-up 16:9 1960s comedy 35mm film shot matching start frame (same woman in red polka-dot headscarf standing beside beige vintage car on mountain road): 0.5-5.8s raises eyebrow with fearless ironic disbelief and speaks in a crisp expressive Russian female voice: "У вас что, своих нет? Без меня и так хватает людей!"; 5.8-7.9s holds a poised skeptical half-smile with natural mountain breeze.
+
+[S01_07] Первый кадр: Woman gesturing on mountain road (KF_S01_07_balbes_road.jpg)  ->  S01_07_raw.mp4
+Medium close-up 16:9 1960s comedy 35mm film shot matching start frame (same woman in black beret and striped telnyashka holding plain coffee cup on mountain road): 0.5-6.4s gestures expressively with open hand and speaks in a playful lively Russian female comedic voice: "Есть… но они процессы не запускают, а только пьют кофе и болтают целый день!"; 6.4-7.9s gives a sheepish comedic shrug and grin.

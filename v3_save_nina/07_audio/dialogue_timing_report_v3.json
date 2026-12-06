@@ -1,0 +1,454 @@
+{
+  "total_target_sec": 298.5,
+  "scene_summary": {
+    "S01": {
+      "budget_sec": 40.0,
+      "lines": 6,
+      "speech_sec": 50.74,
+      "with_pauses_sec": 53.44,
+      "visual_action_headroom_sec": -13.44
+    },
+    "S02": {
+      "budget_sec": 45.0,
+      "lines": 9,
+      "speech_sec": 42.84,
+      "with_pauses_sec": 46.89,
+      "visual_action_headroom_sec": -1.89
+    },
+    "S03": {
+      "budget_sec": 45.0,
+      "lines": 8,
+      "speech_sec": 41.97,
+      "with_pauses_sec": 45.57,
+      "visual_action_headroom_sec": -0.57
+    },
+    "S04": {
+      "budget_sec": 50.0,
+      "lines": 4,
+      "speech_sec": 17.28,
+      "with_pauses_sec": 19.08,
+      "visual_action_headroom_sec": 30.92
+    },
+    "S05": {
+      "budget_sec": 70.0,
+      "lines": 9,
+      "speech_sec": 41.02,
+      "with_pauses_sec": 45.07,
+      "visual_action_headroom_sec": 24.93
+    },
+    "S06": {
+      "budget_sec": 48.5,
+      "lines": 9,
+      "speech_sec": 37.84,
+      "with_pauses_sec": 41.89,
+      "visual_action_headroom_sec": 6.61
+    }
+  },
+  "lines": [
+    {
+      "index": 1,
+      "scene": "S01",
+      "dialogue_id": "D01",
+      "speaker": "narrator",
+      "duration_sec": 11.89,
+      "text": "Каждый день Нина отправлялась на работу из Фабричного посёлка. Её путь был нелёгким: пробки, звонки, отчёты, тарифы… Но ничто не могло остановить её!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\01_S01_D01_narrator.wav"
+    },
+    {
+      "index": 2,
+      "scene": "S01",
+      "dialogue_id": "D02",
+      "speaker": "nina",
+      "duration_sec": 9.92,
+      "text": "Так… комиссии проверены, карточки клиентов обработаны, сейфы учтены… АИС ОИП работает! Ну всё, можно ехать на работу!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\02_S01_D02_nina.wav"
+    },
+    {
+      "index": 3,
+      "scene": "S01",
+      "dialogue_id": "D03",
+      "speaker": "nina",
+      "duration_sec": 9.91,
+      "text": "Да, коллеги! Я уже в пути! Нет, я не могу согласовать заявку за рулём! Нет, я не могу закрыть тикет голосом!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\03_S01_D03_nina.wav"
+    },
+    {
+      "index": 4,
+      "scene": "S01",
+      "dialogue_id": "D04",
+      "speaker": "byvaly",
+      "duration_sec": 9.05,
+      "text": "Нина! Нам срочно нужно тебя похитить! Товарищ Сахов в тебя безумно влюблён, и ты нужна, чтобы решить его проблемы!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\04_S01_D04_byvaly.wav"
+    },
+    {
+      "index": 5,
+      "scene": "S01",
+      "dialogue_id": "D05",
+      "speaker": "nina",
+      "duration_sec": 4.38,
+      "text": "У вас что, своих нет? Без меня и так хватает людей!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\05_S01_D05_nina.wav"
+    },
+    {
+      "index": 6,
+      "scene": "S01",
+      "dialogue_id": "D06",
+      "speaker": "balbes",
+      "duration_sec": 5.59,
+      "text": "Есть… но они у нас процессы не запускают, а только обсуждают, пьют кофе и болтают целый день!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\06_S01_D06_balbes.wav"
+    },
+    {
+      "index": 7,
+      "scene": "S02",
+      "dialogue_id": "D07",
+      "speaker": "doctor",
+      "duration_sec": 2.03,
+      "text": "Шурик, что тебя беспокоит?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\07_S02_D07_doctor.wav"
+    },
+    {
+      "index": 8,
+      "scene": "S02",
+      "dialogue_id": "D08",
+      "speaker": "shurik",
+      "duration_sec": 4.56,
+      "text": "Всё зависло, платежи задерживаются, а ситуация возникла в самый конец года!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\08_S02_D08_shurik.wav"
+    },
+    {
+      "index": 9,
+      "scene": "S02",
+      "dialogue_id": "D09",
+      "speaker": "doctor",
+      "duration_sec": 2.01,
+      "text": "Не нервничай, всё уладится!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\09_S02_D09_doctor.wav"
+    },
+    {
+      "index": 10,
+      "scene": "S02",
+      "dialogue_id": "D10",
+      "speaker": "shurik",
+      "duration_sec": 9.09,
+      "text": "Они сначала пишут на почту, потом звонят, потом пишут в Ватсап, а потом спрашивают, почему мы не ответили в Ватсап! Тут со всех сторон прилетает!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\10_S02_D10_shurik.wav"
+    },
+    {
+      "index": 11,
+      "scene": "S02",
+      "dialogue_id": "D11",
+      "speaker": "doctor",
+      "duration_sec": 6.22,
+      "text": "Ясно, случай тяжёлый! Терпения тебе и сил — главное не нервничай, всё решится!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\11_S02_D11_doctor.wav"
+    },
+    {
+      "index": 12,
+      "scene": "S02",
+      "dialogue_id": "D12",
+      "speaker": "shurik",
+      "duration_sec": 4.86,
+      "text": "Нина?! Похищена?! Я должна её спасти!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\12_S02_D12_shurik.wav"
+    },
+    {
+      "index": 13,
+      "scene": "S02",
+      "dialogue_id": "D13",
+      "speaker": "doctor",
+      "duration_sec": 4.85,
+      "text": "Тебе не стоит идти одной! У вас текучка, без тебя всё завалится!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\13_S02_D13_doctor.wav"
+    },
+    {
+      "index": 14,
+      "scene": "S02",
+      "dialogue_id": "D14",
+      "speaker": "shurik",
+      "duration_sec": 4.6,
+      "text": "Работа подождёт! Коллега — нет, она мой лучший друг!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\14_S02_D14_shurik.wav"
+    },
+    {
+      "index": 15,
+      "scene": "S02",
+      "dialogue_id": "D15",
+      "speaker": "doctor",
+      "duration_sec": 4.62,
+      "text": "Вернись! У вас ещё семьдесят восемь необработанных обращений!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\15_S02_D15_doctor.wav"
+    },
+    {
+      "index": 16,
+      "scene": "S03",
+      "dialogue_id": "D16",
+      "speaker": "byvaly",
+      "duration_sec": 6.4,
+      "text": "Нина, мы хотим, чтобы вы перешли к нам! У нас перспективы, развитие, карьера!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\16_S03_D16_byvaly.wav"
+    },
+    {
+      "index": 17,
+      "scene": "S03",
+      "dialogue_id": "D17",
+      "speaker": "nina",
+      "duration_sec": 3.53,
+      "text": "Ни за что! Я своих никогда не бросаю!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\17_S03_D17_nina.wav"
+    },
+    {
+      "index": 18,
+      "scene": "S03",
+      "dialogue_id": "D18",
+      "speaker": "balbes",
+      "duration_sec": 3.61,
+      "text": "Какие ещё свои? У нас лучше, чем у вас!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\18_S03_D18_balbes.wav"
+    },
+    {
+      "index": 19,
+      "scene": "S03",
+      "dialogue_id": "D19",
+      "speaker": "nina",
+      "duration_sec": 6.71,
+      "text": "А как же мои процессы? Обработка счетов, электронные каналы, РГУ — они же без меня встанут!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\19_S03_D19_nina.wav"
+    },
+    {
+      "index": 20,
+      "scene": "S03",
+      "dialogue_id": "D20",
+      "speaker": "trus",
+      "duration_sec": 1.68,
+      "text": "Спросим у соседнего отдела!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\20_S03_D20_trus.wav"
+    },
+    {
+      "index": 21,
+      "scene": "S03",
+      "dialogue_id": "D21",
+      "speaker": "sakhov",
+      "duration_sec": 5.88,
+      "text": "Нина, я без тебя не могу жить! Прошу, переходи ко мне — я тебе все условия сделаю!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\21_S03_D21_sakhov.wav"
+    },
+    {
+      "index": 22,
+      "scene": "S03",
+      "dialogue_id": "D22",
+      "speaker": "nina",
+      "duration_sec": 9.0,
+      "text": "Вы не банк… вы воры! Вы смотрите только на свою выгоду, а хочет человек или нет — вам всё равно! Я ни за что к вам не перейду!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\22_S03_D22_nina.wav"
+    },
+    {
+      "index": 23,
+      "scene": "S03",
+      "dialogue_id": "D23",
+      "speaker": "byvaly",
+      "duration_sec": 5.16,
+      "text": "Вот поэтому мы вас и похитили! Нам нужна система и ваш ум!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\23_S03_D23_byvaly.wav"
+    },
+    {
+      "index": 24,
+      "scene": "S04",
+      "dialogue_id": "D24",
+      "speaker": "byvaly",
+      "duration_sec": 6.57,
+      "text": "Нина, может, продемонстрируете ваши способности? Покажете, что умеете — потанцуем?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\24_S04_D24_byvaly.wav"
+    },
+    {
+      "index": 25,
+      "scene": "S04",
+      "dialogue_id": "D25",
+      "speaker": "nina",
+      "duration_sec": 6.22,
+      "text": "С удовольствием! Только не мешайте. Это высшая операционная магия!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\25_S04_D25_nina.wav"
+    },
+    {
+      "index": 26,
+      "scene": "S04",
+      "dialogue_id": "D26",
+      "speaker": "nina",
+      "duration_sec": 1.6,
+      "text": "Ну что, освоили?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\26_S04_D26_nina.wav"
+    },
+    {
+      "index": 27,
+      "scene": "S04",
+      "dialogue_id": "D27",
+      "speaker": "balbes",
+      "duration_sec": 2.89,
+      "text": "Нет… но заявку на обучение уже создали!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\27_S04_D27_balbes.wav"
+    },
+    {
+      "index": 28,
+      "scene": "S05",
+      "dialogue_id": "D28",
+      "speaker": "shurik",
+      "duration_sec": 5.41,
+      "text": "Всем здравствуйте! Где Нина? Где ваш товарищ Сахов?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\28_S05_D28_shurik.wav"
+    },
+    {
+      "index": 29,
+      "scene": "S05",
+      "dialogue_id": "D29",
+      "speaker": "byvaly",
+      "duration_sec": 0.66,
+      "text": "А вы кто?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\29_S05_D29_byvaly.wav"
+    },
+    {
+      "index": 30,
+      "scene": "S05",
+      "dialogue_id": "D30",
+      "speaker": "shurik",
+      "duration_sec": 3.81,
+      "text": "Шурик. Я пришла, чтобы спасти свою Нину!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\30_S05_D30_shurik.wav"
+    },
+    {
+      "index": 31,
+      "scene": "S05",
+      "dialogue_id": "D31",
+      "speaker": "balbes",
+      "duration_sec": 4.7,
+      "text": "И как ты собираешься её спасти? Ты одна, с одной папкой в руке!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\31_S05_D31_balbes.wav"
+    },
+    {
+      "index": 32,
+      "scene": "S05",
+      "dialogue_id": "D32",
+      "speaker": "shurik",
+      "duration_sec": 5.45,
+      "text": "Конечно! Один в поле не воин, но со мной всегда те, кто готов помочь!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\32_S05_D32_shurik.wav"
+    },
+    {
+      "index": 33,
+      "scene": "S05",
+      "dialogue_id": "D33",
+      "speaker": "trus",
+      "duration_sec": 4.11,
+      "text": "А как же твои процессы? Как ты их одних оставила?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\33_S05_D33_trus.wav"
+    },
+    {
+      "index": 34,
+      "scene": "S05",
+      "dialogue_id": "D34",
+      "speaker": "shurik",
+      "duration_sec": 8.27,
+      "text": "У меня целая команда, которая справится с любой задачей — от переводов до цифрового тенге! А сейчас главное — спасти моего друга!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\34_S05_D34_shurik.wav"
+    },
+    {
+      "index": 35,
+      "scene": "S05",
+      "dialogue_id": "D35",
+      "speaker": "nina",
+      "duration_sec": 2.88,
+      "text": "Шурик! Ты пришла меня спасти?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\35_S05_D35_nina.wav"
+    },
+    {
+      "index": 36,
+      "scene": "S05",
+      "dialogue_id": "D36",
+      "speaker": "shurik",
+      "duration_sec": 5.73,
+      "text": "Конечно! Мы своих не бросаем! Мы — одна команда!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\36_S05_D36_shurik.wav"
+    },
+    {
+      "index": 37,
+      "scene": "S06",
+      "dialogue_id": "D37",
+      "speaker": "byvaly",
+      "duration_sec": 6.15,
+      "text": "Всё! Сдаёмся! Только не приводите к нам аудит, мы их боимся!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\37_S06_D37_byvaly.wav"
+    },
+    {
+      "index": 38,
+      "scene": "S06",
+      "dialogue_id": "D38",
+      "speaker": "nina",
+      "duration_sec": 2.85,
+      "text": "Поздно! Аудит уже едет к вам!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\38_S06_D38_nina.wav"
+    },
+    {
+      "index": 39,
+      "scene": "S06",
+      "dialogue_id": "D39",
+      "speaker": "trus",
+      "duration_sec": 2.43,
+      "text": "А можно без замечаний и штрафных санкций?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\39_S06_D39_trus.wav"
+    },
+    {
+      "index": 40,
+      "scene": "S06",
+      "dialogue_id": "D40",
+      "speaker": "shurik",
+      "duration_sec": 8.04,
+      "text": "Нет! За похищение Нины вы ответите головой! Но если всё исправите до конца года — штрафов не будет!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\40_S06_D40_shurik.wav"
+    },
+    {
+      "index": 41,
+      "scene": "S06",
+      "dialogue_id": "D41",
+      "speaker": "balbes",
+      "duration_sec": 1.1,
+      "text": "А если не успеем?",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\41_S06_D41_balbes.wav"
+    },
+    {
+      "index": 42,
+      "scene": "S06",
+      "dialogue_id": "D42",
+      "speaker": "nina",
+      "duration_sec": 3.92,
+      "text": "Тогда не получите тринадцатую зарплату и свой долгожданный KPI!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\42_S06_D42_nina.wav"
+    },
+    {
+      "index": 43,
+      "scene": "S06",
+      "dialogue_id": "D43",
+      "speaker": "shurik",
+      "duration_sec": 4.59,
+      "text": "Коллеги, партнёры сопровождаются, переводы и платежи прошли без зависаний!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\43_S06_D43_shurik.wav"
+    },
+    {
+      "index": 44,
+      "scene": "S06",
+      "dialogue_id": "D44",
+      "speaker": "nina",
+      "duration_sec": 1.24,
+      "text": "Процессы работают!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\44_S06_D44_nina.wav"
+    },
+    {
+      "index": 45,
+      "scene": "S06",
+      "dialogue_id": "D45",
+      "speaker": "ensemble",
+      "duration_sec": 7.52,
+      "text": "А год — закрыт! Ура! Мы всё закрыли и завершили! С Новым годом!",
+      "wav": "v3_save_nina\\07_audio\\timing_vo\\45_S06_D45_ensemble.wav"
+    }
+  ]
+}

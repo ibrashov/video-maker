@@ -1,0 +1,250 @@
+{
+  "total_files_verified": 126,
+  "characters": {
+    "nina": {
+      "role_ru": "Нина (руководитель Дирекции операционных процессов)",
+      "gender": "female",
+      "orig_photo": "nina/photo of person nina.png",
+      "portrait": "nina/01_portrait.jpg",
+      "full_body": "nina/02_full_body.jpg",
+      "crop_box_norm": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "costume_lock": "Red headscarf with white polka dots tied under chin, sleeveless blue-and-white gingham checkered dress with square neckline, white low-heeled shoes, small hoop earrings, small beauty mark below outer right eye",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\nina_face_anchor_sanitized.jpg",
+      "angles": [
+        "nina/angles/back.jpg",
+        "nina/angles/front.jpg",
+        "nina/angles/left_profile.jpg",
+        "nina/angles/right_profile.jpg",
+        "nina/angles/three_quarter_left.jpg",
+        "nina/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "nina/emotions/01_neutral.jpg",
+        "nina/emotions/02_happy.jpg",
+        "nina/emotions/03_laughing.jpg",
+        "nina/emotions/04_surprised.jpg",
+        "nina/emotions/05_worried.jpg",
+        "nina/emotions/06_confused.jpg",
+        "nina/emotions/07_serious.jpg",
+        "nina/emotions/08_determined.jpg",
+        "nina/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    },
+    "shurik": {
+      "role_ru": "Шурик (руководитель Дирекции сопровождения партнеров)",
+      "gender": "female",
+      "orig_photo": "shurik/photo of person shurik.png",
+      "portrait": "shurik/01_portrait.jpg",
+      "full_body": "shurik/02_full_body.jpg",
+      "crop_box_norm": [
+        0.14,
+        0.02,
+        0.86,
+        0.72
+      ],
+      "costume_lock": "SHURIK SPECIAL IDENTITY LOCK: exact approved lower-face geometry (lips, cheeks, jawline, chin with tiny central beauty mark), dark rounded cat-eye glasses with tiny silver T temple detail, short golden-light-brown layered hair with side part, double gold hoop earrings, brown wool blazer/coat over beige-brown-black plaid shirt, dark brown trousers, brown leather lace-up shoes, brown leather shoulder bag on left shoulder",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\shurik_face_anchor_sanitized.jpg",
+      "angles": [
+        "shurik/angles/back.jpg",
+        "shurik/angles/front.jpg",
+        "shurik/angles/left_profile.jpg",
+        "shurik/angles/right_profile.jpg",
+        "shurik/angles/three_quarter_left.jpg",
+        "shurik/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "shurik/emotions/01_neutral.jpg",
+        "shurik/emotions/02_happy.jpg",
+        "shurik/emotions/03_laughing.jpg",
+        "shurik/emotions/04_surprised.jpg",
+        "shurik/emotions/05_worried.jpg",
+        "shurik/emotions/06_confused.jpg",
+        "shurik/emotions/07_serious.jpg",
+        "shurik/emotions/08_determined.jpg",
+        "shurik/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    },
+    "byvaly": {
+      "role_ru": "Бывалый (главный организатор похищения)",
+      "gender": "male",
+      "orig_photo": "byvaly/photo of person byvaly.png",
+      "portrait": "byvaly/01_portrait.jpg",
+      "full_body": "byvaly/02_full_body.jpg",
+      "crop_box_norm": [
+        0.22,
+        0.2,
+        0.6,
+        0.65
+      ],
+      "costume_lock": "Tall grey-brown astrakhan fur papakha hat, beige long-sleeve shirt with vertical brown-grey stripes, dark charcoal-brown trousers with black belt, dark brown leather shoes",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\byvaly_face_anchor_sanitized.jpg",
+      "angles": [
+        "byvaly/angles/back.jpg",
+        "byvaly/angles/front.jpg",
+        "byvaly/angles/left_profile.jpg",
+        "byvaly/angles/right_profile.jpg",
+        "byvaly/angles/three_quarter_left.jpg",
+        "byvaly/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "byvaly/emotions/01_neutral.jpg",
+        "byvaly/emotions/02_happy.jpg",
+        "byvaly/emotions/03_laughing.jpg",
+        "byvaly/emotions/04_surprised.jpg",
+        "byvaly/emotions/05_worried.jpg",
+        "byvaly/emotions/06_confused.jpg",
+        "byvaly/emotions/07_serious.jpg",
+        "byvaly/emotions/08_determined.jpg",
+        "byvaly/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    },
+    "balbes": {
+      "role_ru": "Балбес (исполнитель не по инструкции)",
+      "gender": "female",
+      "orig_photo": "balbes/photo of person balbes.png",
+      "portrait": "balbes/01_portrait.jpg",
+      "full_body": "balbes/02_full_body.jpg",
+      "crop_box_norm": [
+        0.24,
+        0.16,
+        0.66,
+        0.56
+      ],
+      "costume_lock": "Tilted black wool beret, classic black-and-white horizontal striped long-sleeve telnyashka shirt, dark navy-black straight trousers, black loafers, small gold hoop earrings",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\balbes_face_anchor_sanitized.jpg",
+      "angles": [
+        "balbes/angles/back.jpg",
+        "balbes/angles/front.jpg",
+        "balbes/angles/left_profile.jpg",
+        "balbes/angles/right_profile.jpg",
+        "balbes/angles/three_quarter_left.jpg",
+        "balbes/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "balbes/emotions/01_neutral.jpg",
+        "balbes/emotions/02_happy.jpg",
+        "balbes/emotions/03_laughing.jpg",
+        "balbes/emotions/04_surprised.jpg",
+        "balbes/emotions/05_worried.jpg",
+        "balbes/emotions/06_confused.jpg",
+        "balbes/emotions/07_serious.jpg",
+        "balbes/emotions/08_determined.jpg",
+        "balbes/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    },
+    "trus": {
+      "role_ru": "Тупой (в папке trus — отвечает за логику операции)",
+      "gender": "female",
+      "orig_photo": "trus/photo of person trus.png",
+      "portrait": "trus/01_portrait.jpg",
+      "full_body": "trus/02_full_body.jpg",
+      "crop_box_norm": [
+        0.2,
+        0.08,
+        0.82,
+        0.62
+      ],
+      "costume_lock": "Light beige flat cap (newsboy cap), dark charcoal-grey wool suit jacket and matching trousers, light beige collared shirt, dark tie, dark lace-up shoes, light natural freckles and tiny mole on right side of neck",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\trus_face_anchor_sanitized.jpg",
+      "angles": [
+        "trus/angles/back.jpg",
+        "trus/angles/front.jpg",
+        "trus/angles/left_profile.jpg",
+        "trus/angles/right_profile.jpg",
+        "trus/angles/three_quarter_left.jpg",
+        "trus/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "trus/emotions/01_neutral.jpg",
+        "trus/emotions/02_happy.jpg",
+        "trus/emotions/03_laughing.jpg",
+        "trus/emotions/04_surprised.jpg",
+        "trus/emotions/05_worried.jpg",
+        "trus/emotions/06_confused.jpg",
+        "trus/emotions/07_serious.jpg",
+        "trus/emotions/08_determined.jpg",
+        "trus/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    },
+    "sakhov": {
+      "role_ru": "Товарищ Сахов (руководитель «Другого банка»)",
+      "gender": "female",
+      "orig_photo": "sakhov/photo of person sakhov.png",
+      "portrait": "sakhov/01_portrait.jpg",
+      "full_body": "sakhov/02_full_body.jpg",
+      "crop_box_norm": [
+        0.05,
+        0.08,
+        0.95,
+        0.82
+      ],
+      "costume_lock": "Charcoal-grey felt bowler/homburg hat with upturned brim, medium-grey tailored suit jacket and matching trousers, crisp white collared shirt, black-grey-white horizontally striped tie, black lace-up shoes, silver hoop earrings, distinct beauty mark beside right nostril",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\sakhov_face_anchor_sanitized.jpg",
+      "angles": [
+        "sakhov/angles/back.jpg",
+        "sakhov/angles/front.jpg",
+        "sakhov/angles/left_profile.jpg",
+        "sakhov/angles/right_profile.jpg",
+        "sakhov/angles/three_quarter_left.jpg",
+        "sakhov/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "sakhov/emotions/01_neutral.jpg",
+        "sakhov/emotions/02_happy.jpg",
+        "sakhov/emotions/03_laughing.jpg",
+        "sakhov/emotions/04_surprised.jpg",
+        "sakhov/emotions/05_worried.jpg",
+        "sakhov/emotions/06_confused.jpg",
+        "sakhov/emotions/07_serious.jpg",
+        "sakhov/emotions/08_determined.jpg",
+        "sakhov/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    },
+    "doctor": {
+      "role_ru": "Врач (подруга Шурика)",
+      "gender": "female",
+      "orig_photo": "doctor/photo of person doctor.png",
+      "portrait": "doctor/01_portrait.jpg",
+      "full_body": "doctor/02_full_body.jpg",
+      "crop_box_norm": [
+        0.18,
+        0.02,
+        0.78,
+        0.62
+      ],
+      "costume_lock": "Long warm chestnut-blonde straight hair with center part, crisp white medical coat worn open over light blue collared shirt, stethoscope around neck, dark navy trousers, white low-heeled shoes",
+      "sanitized_face_anchor": "v3_save_nina\\03_references_sanitized\\doctor_face_anchor_sanitized.jpg",
+      "angles": [
+        "doctor/angles/back.jpg",
+        "doctor/angles/front.jpg",
+        "doctor/angles/left_profile.jpg",
+        "doctor/angles/right_profile.jpg",
+        "doctor/angles/three_quarter_left.jpg",
+        "doctor/angles/three_quarter_right.jpg"
+      ],
+      "emotions": [
+        "doctor/emotions/01_neutral.jpg",
+        "doctor/emotions/02_happy.jpg",
+        "doctor/emotions/03_laughing.jpg",
+        "doctor/emotions/04_surprised.jpg",
+        "doctor/emotions/05_worried.jpg",
+        "doctor/emotions/06_confused.jpg",
+        "doctor/emotions/07_serious.jpg",
+        "doctor/emotions/08_determined.jpg",
+        "doctor/emotions/09_suspicious.jpg"
+      ],
+      "file_count": 18
+    }
+  }
+}
