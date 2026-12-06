@@ -1,0 +1,33 @@
+{
+  "character_id": "CHAR_08_CAPTAIN_AMERICA",
+  "slug": "captain_america",
+  "hero_name_ru": "Капитан Америка",
+  "employee_name": "Айнура",
+  "gender": "Ж",
+  "department_role": "Регламенты и порядок",
+  "original_employee_photos": [
+    "characters/ainura(captain_america)/captain_america.jpeg"
+  ],
+  "primary_employee_photo": "characters/ainura(captain_america)/captain_america.jpeg",
+  "canonical_master_image": "generated/captain_america/master_v01.png",
+  "approved_generated_views": [
+    "generated/captain_america/action.png",
+    "generated/captain_america/expressions.png",
+    "generated/captain_america/front.png",
+    "generated/captain_america/full_body_back.png",
+    "generated/captain_america/full_body_front.png",
+    "generated/captain_america/master_v01.png",
+    "generated/captain_america/three_quarter_left.png",
+    "generated/captain_america/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Defined cheekbones, dark hair tied in neat low ponytail with loose strand near left cheek, uncovered face.",
+  "costume_and_prop_lock": "Navy-blue tactical uniform jacket with crimson and silver-white chest chevrons, shoulder harness straps, policy/workflow shield on left arm.",
+  "voice_profile_lock": "Principled, firm, inspiring female command voice.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

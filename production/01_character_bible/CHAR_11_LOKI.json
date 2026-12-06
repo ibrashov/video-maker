@@ -1,0 +1,36 @@
+{
+  "character_id": "CHAR_11_LOKI",
+  "slug": "loki",
+  "hero_name_ru": "Локи",
+  "employee_name": "Тахмина",
+  "gender": "Ж",
+  "department_role": "Переговоры и дипломатия",
+  "original_employee_photos": [
+    "characters/tahmina(loki)/loki_01.png",
+    "characters/tahmina(loki)/loki_02.png"
+  ],
+  "primary_employee_photo": "characters/tahmina(loki)/loki_01.png",
+  "canonical_master_image": "generated/loki/master_v01.png",
+  "approved_generated_views": [
+    "generated/loki/action.png",
+    "generated/loki/expressions.png",
+    "generated/loki/front.png",
+    "generated/loki/full_body_back.png",
+    "generated/loki/full_body_front.png",
+    "generated/loki/master_v01.png",
+    "generated/loki/profile_left.png",
+    "generated/loki/profile_right.png",
+    "generated/loki/three_quarter_left.png",
+    "generated/loki/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Wavy honey-brown hair, expressive almond brown eyes, charismatic diplomatic smile (primary face ref: loki_01.png).",
+  "costume_and_prop_lock": "Emerald-green and black tailored long coat with gold geometric embroidery and sculpted gold horned Loki crown; glowing green holographic contracts.",
+  "voice_profile_lock": "Velvety, clever, charmingly sly diplomatic female voice.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

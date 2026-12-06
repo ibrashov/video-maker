@@ -1,0 +1,32 @@
+{
+  "character_id": "CHAR_09_CAPTAIN_MARVEL",
+  "slug": "captain_marvel",
+  "hero_name_ru": "Капитан Марвел",
+  "employee_name": "Арай",
+  "gender": "Ж",
+  "department_role": "Спасение критических ситуаций",
+  "original_employee_photos": [
+    "characters/arai(captain_marvel)/captain_marvel_01.png",
+    "characters/arai(captain_marvel)/captain_marvel_02.png",
+    "characters/arai(captain_marvel)/captain_marvel_03.png",
+    "characters/arai(captain_marvel)/captain_marvel_04.png"
+  ],
+  "primary_employee_photo": "characters/arai(captain_marvel)/captain_marvel_02.png",
+  "canonical_master_image": "generated/captain_marvel/master_v01.png",
+  "approved_generated_views": [
+    "generated/captain_marvel/full_body_front.png",
+    "generated/captain_marvel/master_v01.png",
+    "generated/captain_marvel/three_quarter_left.png",
+    "generated/captain_marvel/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Straight medium-brown/chestnut hair past shoulders, calm fearless gaze (primary face ref: captain_marvel_02.png).",
+  "costume_and_prop_lock": "Crimson and navy-blue armored suit with gold trim and 8-pointed gold chest star; golden cosmic photon aura.",
+  "voice_profile_lock": "Bold, dynamic, heroic female voice.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

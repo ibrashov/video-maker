@@ -1,0 +1,35 @@
+{
+  "character_id": "CHAR_05_HAWKEYE",
+  "slug": "hawkeye",
+  "hero_name_ru": "Соколиный глаз",
+  "employee_name": "Асель",
+  "gender": "Ж",
+  "department_role": "Контроль и точность",
+  "original_employee_photos": [
+    "characters/asel(hawkeye)/hawkeye.jpeg"
+  ],
+  "primary_employee_photo": "characters/asel(hawkeye)/hawkeye.jpeg",
+  "canonical_master_image": "generated/hawkeye/master_v01.png",
+  "approved_generated_views": [
+    "generated/hawkeye/action.png",
+    "generated/hawkeye/expressions.png",
+    "generated/hawkeye/front.png",
+    "generated/hawkeye/full_body_back.png",
+    "generated/hawkeye/full_body_front.png",
+    "generated/hawkeye/master_v01.png",
+    "generated/hawkeye/profile_left.png",
+    "generated/hawkeye/profile_right.png",
+    "generated/hawkeye/three_quarter_left.png",
+    "generated/hawkeye/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Straight black shoulder-length hair with center part, focused brown eyes, natural cheekbones, uncovered face.",
+  "costume_and_prop_lock": "Black and deep-purple tactical jacket with diagonal quiver strap across chest; high-tech bow with glowing violet-cyan energy arrow.",
+  "voice_profile_lock": "Crisp, precise, sharp-witted female analyst voice.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

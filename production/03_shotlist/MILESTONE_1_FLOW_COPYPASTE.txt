@@ -1,0 +1,56 @@
+================================================================================
+ГОТОВЫЕ COPY-PASTE ПРОМПТЫ ДЛЯ 3 ПЕРСОНАЖНЫХ ТЕСТОВ В GOOGLE FLOW
+Проект: BCC_AVENGERS_2026 (https://flow.google.com/project/f91e2031-a656-440a-9c34-ef5d07ea2a9b)
+Текущий баланс: 1 005 кредитов  |  Бюджет на 3 клипа: 30 кредитов (остаток: ~975 кр)
+================================================================================
+
+ПОЧЕМУ НУЖЕН РУЧНОЙ КЛИК:
+Google Flow включил антибот-защиту reCAPTCHA Enterprise на автоматические клики
+браузерного агента («Мы заметили подозрительную активность»). При обычном клике
+мышкой от человека генерация проходит штатно.
+
+КАК СГЕНЕРИРОВАТЬ ЗА 3 МИНУТЫ:
+1. Нажмите F5 (Обновить страницу) во вкладке проекта BCC_AVENGERS_2026, чтобы
+   сбросить уведомление reCAPTCHA.
+2. Все ваши изображения УЖЕ загружены в медиатеку проекта!
+3. Сгенерируйте по очереди 3 клипа ниже (дожидаясь завершения каждого перед
+   следующим) и скачайте их («Скачать -> 720p Исходный размер») в папку:
+     c:\dev\BCC Corporate Film 2026\production\06_video_raw\
+   (переименовывать файлы НЕ обязательно — я сам определю каждый клип визуально!).
+4. ВАЖНО (если сработает фильтр «сторонних поставщиков контента» на броне):
+   Неуспешная попытка списывает 0 кредитов. Если Veo 3.1 - Lite (10 кр) отклонит
+   броню Таноса или Железного человека из-за фильтра Marvel, просто переключите
+   модель рядом с кнопкой на:
+     -> Omni 1.1 Flash (720p · 6 сек. · x1 = 10 кр)  ИЛИ
+     -> Omni 1.2 Flash (720p · 5 сек. · x1 = 15 кр)
+   и нажмите «→» с тем же промптом!
+
+--------------------------------------------------------------------------------
+КЛИП 1 — TEST 01: THANOS REVEAL (Юсуп — он же финал Сцены 1 S01_06!)
+Режим: Видео -> Кадры  |  Формат: 16:9  |  Вариантов: x1
+• Первый кадр: выберите из проекта уже готовый кадр "Man seated on obsidian throne"
+  (где Юсуп слегка опустил голову, а камни на левой руке ещё не горят)
+• Последний кадр: выберите из проекта 01_TEST01_THANOS_throne_16x9_kf.png
+• Модель: Veo 3.1 - Lite (10 кр) — при фильтре переключите на Omni 1.1 Flash (720p, 6с, x1 = 10 кр)
+--------------------------------------------------------------------------------
+Cinematic live-action shot, 35mm lens, slow smooth camera push-in. Strictly preserving the exact facial structure and features of the seated man from the frames without any face morphing, he slowly lifts his head from looking down, locks eyes directly with the camera with a confident theatrical half-smirk, and raises his left arm as warm colorful light illuminates his face amid soft drifting mist. Deep resonant room drone and subtle crystal chime, no spoken words.
+
+--------------------------------------------------------------------------------
+КЛИП 2 — TEST 02: IRON MAN LEADER (Гульнара — проверка стабильности лица)
+Режим: Видео -> Кадры  |  Формат: 16:9  |  Вариантов: x1
+• Первый кадр: выберите из проекта 02_TEST02_IRONMAN_gulnara_16x9_kf.png
+• Последний кадр: оставьте ПУСТЫМ
+  (или по желанию сначала создайте бесплатный 0-кр кадр в Nano Banana Pro в 3/4 с голограммой
+   и поставьте его в Первый, а 02_TEST02_IRONMAN_gulnara_16x9_kf.png — в Последний)
+• Модель: Veo 3.1 - Lite (10 кр) — при фильтре переключите на Omni 1.1 Flash (720p, 6с, x1 = 10 кр)
+--------------------------------------------------------------------------------
+Cinematic live-action shot, 50mm lens f/2.0, shallow depth of field, gentle smooth camera push-in. Strictly preserving 100% of the woman's exact facial identity, natural skin pores, dark brown eyes, small beauty mark on her right cheek, and dark wavy shoulder-length hair from the start frame without any morphing, she raises one hand to smoothly swipe and interact with floating translucent blue and gold geometric glass panels, glances briefly at the glowing display, then turns confidently back toward the camera with a warm, poised executive leadership smile. Soft futuristic control room hum and gentle glass chime, natural 5-finger anatomy, no spoken words.
+
+--------------------------------------------------------------------------------
+КЛИП 3 — TEST 03: BLACK WIDOW LEADER (Раушан — очки, причёска и костюм)
+Режим: Видео -> Кадры  |  Формат: 16:9  |  Вариантов: x1
+• Первый кадр: выберите из проекта 03_TEST03_BLACKWIDOW_raushan_16x9_kf.png
+• Последний кадр: оставьте ПУСТЫМ
+• Модель: Veo 3.1 - Lite (10 кр) — при фильтре переключите на Omni 1.1 Flash (720p, 6с, x1 = 10 кр)
+--------------------------------------------------------------------------------
+Cinematic live-action shot, 50mm lens f/2.0, subtle smooth camera push-in. Strictly preserving 100% of the woman's exact facial identity, black cat-eye glasses, short warm honey-blonde styled hair, gold hoop earrings, and tiny chin mole from the start frame without any morphing, she operates the glowing translucent glass tablet in her hands for two seconds, notices a bright red alert node flash in the holographic network reflecting subtly on her glasses, looks up from the tablet, and turns her gaze confidently into the camera with a calm, charismatic leadership smile. Quiet control room ambience and soft digital pulse, natural 5-finger anatomy, no spoken words.

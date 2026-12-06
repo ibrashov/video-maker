@@ -1,0 +1,30 @@
+{
+  "character_id": "CHAR_07_SCARLET_WITCH",
+  "slug": "scarlet_witch",
+  "hero_name_ru": "Алая Ведьма",
+  "employee_name": "Зарина",
+  "gender": "Ж",
+  "department_role": "Магия сложных случаев",
+  "original_employee_photos": [
+    "characters/zarina(scarlet_witch)/scarlet_witch.jpeg"
+  ],
+  "primary_employee_photo": "characters/zarina(scarlet_witch)/scarlet_witch.jpeg",
+  "canonical_master_image": "generated/scarlet_witch/master_v01.png",
+  "approved_generated_views": [
+    "generated/scarlet_witch/full_body_front.png",
+    "generated/scarlet_witch/master_v01.png",
+    "generated/scarlet_witch/profile_left.png",
+    "generated/scarlet_witch/profile_right.png",
+    "generated/scarlet_witch/three_quarter_left.png"
+  ],
+  "facial_identity_lock": "Long straight dark hair, warm natural skin tone (pink selfie filter neutralized per master_v01.png), expressive brown eyes.",
+  "costume_and_prop_lock": "Dark crimson textured structured jacket with black-silver trim and sculpted crimson Scarlet Witch crown/tiara; red chaos-magic energy.",
+  "voice_profile_lock": "Mystical, smooth dramatic female voice shifting into relatable office exasperation.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

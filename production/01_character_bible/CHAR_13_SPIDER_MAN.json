@@ -1,0 +1,33 @@
+{
+  "character_id": "CHAR_13_SPIDER_MAN",
+  "slug": "spider_man",
+  "hero_name_ru": "Человек-паук",
+  "employee_name": "Жасулан",
+  "gender": "М",
+  "department_role": "Многозадачность",
+  "original_employee_photos": [
+    "characters/zhasulan(spider_man)/spider_man.png"
+  ],
+  "primary_employee_photo": "characters/zhasulan(spider_man)/spider_man.png",
+  "canonical_master_image": "generated/spider_man/master_v01.png",
+  "approved_generated_views": [
+    "generated/spider_man/expressions.png",
+    "generated/spider_man/front.png",
+    "generated/spider_man/full_body_turnaround.png",
+    "generated/spider_man/master_v01.png",
+    "generated/spider_man/profile_left.png",
+    "generated/spider_man/profile_right.png",
+    "generated/spider_man/three_quarter_left.png",
+    "generated/spider_man/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Short black faded haircut, expressive brown eyes, light mustache/stubble, uncovered head in all dialogue and reaction shots.",
+  "costume_and_prop_lock": "Textured crimson and navy-blue Iron-Spider tactical suit with gold-bronze spider trim; glowing cyan-white digital web lines holding laptop/phone.",
+  "voice_profile_lock": "Fast-talking, youthful, energetic male tenor.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

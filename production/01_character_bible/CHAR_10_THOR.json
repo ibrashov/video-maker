@@ -1,0 +1,33 @@
+{
+  "character_id": "CHAR_10_THOR",
+  "slug": "thor",
+  "hero_name_ru": "Тор",
+  "employee_name": "Ира",
+  "gender": "Ж",
+  "department_role": "Сила переговоров",
+  "original_employee_photos": [
+    "characters/ira(thor)/thor.jpeg"
+  ],
+  "primary_employee_photo": "characters/ira(thor)/thor.jpeg",
+  "canonical_master_image": "generated/thor/master_v01.png",
+  "approved_generated_views": [
+    "generated/thor/front.png",
+    "generated/thor/full_body_back.png",
+    "generated/thor/full_body_front.png",
+    "generated/thor/master_v01.png",
+    "generated/thor/profile_left.png",
+    "generated/thor/profile_right.png",
+    "generated/thor/three_quarter_left.png",
+    "generated/thor/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Voluminous wavy silver-ash blonde curls to shoulders, grey-green eyes (use portrait area of thor.jpeg only; exclude social UI and sunglasses).",
+  "costume_and_prop_lock": "Engraved brushed-silver Asgardian breastplate with circular medallions, crimson cape, Mjolnir hammer with blue lightning in right hand.",
+  "voice_profile_lock": "Resonant, epic female voice with bright comedic punchline delivery.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "character_id": "CHAR_12_VISION",
+  "slug": "vision",
+  "hero_name_ru": "Вижн",
+  "employee_name": "Айжан",
+  "gender": "Ж",
+  "department_role": "Аналитика и логика",
+  "original_employee_photos": [
+    "characters/aizhan(vision)/vision.png"
+  ],
+  "primary_employee_photo": "characters/aizhan(vision)/vision.png",
+  "canonical_master_image": "generated/vision/master_v01.png",
+  "approved_generated_views": [
+    "generated/vision/action.png",
+    "generated/vision/expressions.png",
+    "generated/vision/front.png",
+    "generated/vision/full_body_back.png",
+    "generated/vision/full_body_front.png",
+    "generated/vision/master_v01.png",
+    "generated/vision/profile_left.png",
+    "generated/vision/profile_right.png",
+    "generated/vision/three_quarter_left.png",
+    "generated/vision/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Natural human skin tone and exact facial features of Aizhan: short dark bob hair, gold hoop earrings, yellow Mind Stone on forehead with subtle gold temple circuitry.",
+  "costume_and_prop_lock": "Burgundy and teal structured tunic with gold piping and matte-gold cape; floating cyan-gold predictive analytics holograms.",
+  "voice_profile_lock": "Calm, crystal-clear, hyper-logical female voice with deadpan delivery.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

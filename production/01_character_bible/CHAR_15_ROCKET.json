@@ -1,0 +1,28 @@
+{
+  "character_id": "CHAR_15_ROCKET",
+  "slug": "rocket",
+  "hero_name_ru": "Ракета",
+  "employee_name": "Оригинальный персонаж",
+  "gender": "М",
+  "department_role": "Технические решения",
+  "original_employee_photos": [],
+  "primary_employee_photo": null,
+  "canonical_master_image": "generated/rocket/master_v01.png",
+  "approved_generated_views": [
+    "generated/rocket/action.png",
+    "generated/rocket/full_body_front.png",
+    "generated/rocket/master_v01.png",
+    "generated/rocket/three_quarter_left.png",
+    "generated/rocket/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Photorealistic anthropomorphic raccoon IT engineer (strictly raccoon, NEVER human!). Detailed fur, mischievous dark eyes.",
+  "costume_and_prop_lock": "Dark charcoal-gray and muted teal-blue utility work jacket, mini screwdrivers and pen in left chest pocket, compact headset around neck.",
+  "voice_profile_lock": "Energetic, rapid, sarcastic tech-engineer male voice.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "character_id": "CHAR_06_STAR_LORD",
+  "slug": "star_lord",
+  "hero_name_ru": "Звёздный Лорд",
+  "employee_name": "Жанайым",
+  "gender": "Ж",
+  "department_role": "Коммуникации и настроение команды",
+  "original_employee_photos": [
+    "characters/zhanaiym(star_lord)/star_lord_01.jpeg",
+    "characters/zhanaiym(star_lord)/star_lord_02.jpeg"
+  ],
+  "primary_employee_photo": "characters/zhanaiym(star_lord)/star_lord_02.jpeg",
+  "canonical_master_image": "generated/star_lord/master_v01.png",
+  "approved_generated_views": [
+    "generated/star_lord/action.png",
+    "generated/star_lord/expressions.png",
+    "generated/star_lord/front.png",
+    "generated/star_lord/full_body_back.png",
+    "generated/star_lord/full_body_front.png",
+    "generated/star_lord/master_v01.png",
+    "generated/star_lord/profile_left.png",
+    "generated/star_lord/profile_right.png",
+    "generated/star_lord/three_quarter_left.png",
+    "generated/star_lord/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Long dark hair with center part, warm bright smile, small gold hoop earrings (primary face ref: star_lord_02.jpeg, ignore tinsel in 01).",
+  "costume_and_prop_lock": "Burgundy leather jacket over charcoal turtleneck, dark trousers, silver-orange retro-futuristic over-ear headphones.",
+  "voice_profile_lock": "Upbeat, musical, cheerful female voice with playful irony.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

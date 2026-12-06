@@ -1,0 +1,33 @@
+{
+  "character_id": "CHAR_14_DOCTOR_STRANGE",
+  "slug": "doctor_strange",
+  "hero_name_ru": "Доктор Стрэндж",
+  "employee_name": "Рита",
+  "gender": "Ж",
+  "department_role": "Эксперт по сложным процессам",
+  "original_employee_photos": [
+    "characters/rita(doctor_strange)/doctor_strange.png"
+  ],
+  "primary_employee_photo": "characters/rita(doctor_strange)/doctor_strange.png",
+  "canonical_master_image": "generated/doctor_strange/master_v02.png",
+  "approved_generated_views": [
+    "generated/doctor_strange/expressions.png",
+    "generated/doctor_strange/front.png",
+    "generated/doctor_strange/full_body_back.png",
+    "generated/doctor_strange/full_body_front.png",
+    "generated/doctor_strange/master_v01.png",
+    "generated/doctor_strange/master_v02.png",
+    "generated/doctor_strange/profile_right.png",
+    "generated/doctor_strange/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Straight dark hair, silver hoop earrings, mandatory signature beauty mark/mole beside right nostril (viewer's left) and tiny dot under right eye.",
+  "costume_and_prop_lock": "CANONICAL SUIT = master_v02.png: ornate dark-blue layered tunic with leather cross-straps, cosmic shoulder armor, and burgundy Cloak of Levitation; spinning golden portals of Excel spreadsheets.",
+  "voice_profile_lock": "Wise, deadpan mystical female voice.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

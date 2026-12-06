@@ -1,0 +1,125 @@
+{
+  "project_title": "МСТИТЕЛИ ЦОС: ФИНАЛ ГОДА",
+  "output_master_filename": "BCC_AVENGERS_ENDGAME_2026_FINAL.mp4",
+  "milestone_1_preview_filename": "BCC_AVENGERS_SCENE_01_PREVIEW.mp4",
+  "max_duration_seconds": 290,
+  "target_duration_seconds": 290,
+  "video_spec": {
+    "resolution": "1920x1080",
+    "aspect_ratio": "16:9",
+    "fps": 24,
+    "color_space": "bt709",
+    "codec": "libx264 High@L4.1 CRF 16"
+  },
+  "audio_spec": {
+    "sample_rate_hz": 48000,
+    "channels": "stereo",
+    "target_loudness_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "codec": "AAC 256kbps"
+  },
+  "cast_count": 15,
+  "scenes": [
+    {
+      "scene_id": "SCENE_01",
+      "title_en": "BEGINNING OF THE END",
+      "title_ru": "НАЧАЛО КОНЦА",
+      "start_sec": 0.0,
+      "end_sec": 30.0,
+      "duration_sec": 30.0,
+      "shots": ["S01_01", "S01_02", "S01_03", "S01_04", "S01_05", "S01_06"],
+      "characters": ["CHAR_13_SPIDER_MAN", "CHAR_03_THANOS"],
+      "summary": "Тревога в ночном ЦОС, каскад красных уведомлений, попытка включить «Не беспокоить», титр «ЗАКРЫТИЕ ГОДА» и появление Таноса."
+    },
+    {
+      "scene_id": "SCENE_02",
+      "title_en": "THANOS",
+      "title_ru": "ТАНОС — ПОВЕЛИТЕЛЬ ДЕДЛАЙНОВ",
+      "start_sec": 30.0,
+      "end_sec": 60.0,
+      "duration_sec": 30.0,
+      "shots": ["S02_01", "S02_02", "S02_03", "S02_04", "S02_05", "S02_06"],
+      "characters": ["CHAR_03_THANOS"],
+      "summary": "Тронный зал дедлайнов, презентация 6 камней бесконечности на левой перчатке и монолог злодея."
+    },
+    {
+      "scene_id": "SCENE_03",
+      "title_en": "AVENGERS ASSEMBLE",
+      "title_ru": "СБОР МСТИТЕЛЕЙ",
+      "start_sec": 60.0,
+      "end_sec": 85.0,
+      "duration_sec": 25.0,
+      "shots": ["S03_01", "S03_02", "S03_03", "S03_04", "S03_05"],
+      "characters": ["CHAR_01_IRON_MAN", "CHAR_02_BLACK_WIDOW"],
+      "summary": "Эпическое появление Гульнары (ДОП) и Раушан (ДСП) и общий призыв «Мстители… собираемся!»."
+    },
+    {
+      "scene_id": "SCENE_04",
+      "title_en": "SUPERPOWERS",
+      "title_ru": "СУПЕРСПОСОБНОСТИ",
+      "start_sec": 85.0,
+      "end_sec": 155.0,
+      "duration_sec": 70.0,
+      "shots": ["S04_01", "S04_02", "S04_03", "S04_04", "S04_05", "S04_06", "S04_07", "S04_08", "S04_09", "S04_10", "S04_11", "S04_12"],
+      "characters": [
+        "CHAR_08_CAPTAIN_AMERICA", "CHAR_12_VISION", "CHAR_14_DOCTOR_STRANGE", "CHAR_04_HULK",
+        "CHAR_05_HAWKEYE", "CHAR_13_SPIDER_MAN", "CHAR_10_THOR", "CHAR_11_LOKI",
+        "CHAR_06_STAR_LORD", "CHAR_15_ROCKET", "CHAR_07_SCARLET_WITCH", "CHAR_09_CAPTAIN_MARVEL"
+      ],
+      "summary": "Персональные выходы 12 супергероев с их корпоративными суперспособностями и шутками."
+    },
+    {
+      "scene_id": "SCENE_05",
+      "title_en": "THANOS ATTACK",
+      "title_ru": "АТАКА ТАНОСА",
+      "start_sec": 155.0,
+      "end_sec": 205.0,
+      "duration_sec": 50.0,
+      "shots": ["S05_01", "S05_02", "S05_03", "S05_04", "S05_05", "S05_06", "S05_07", "S05_08", "S05_09"],
+      "characters": ["CHAR_03_THANOS", "CHAR_13_SPIDER_MAN", "CHAR_14_DOCTOR_STRANGE", "CHAR_15_ROCKET", "CHAR_11_LOKI", "CHAR_04_HULK", "CHAR_01_IRON_MAN", "CHAR_02_BLACK_WIDOW"],
+      "summary": "Щелчок Таноса, 999+ уведомлений, 300 задач «всех в копию руководителям» и комедийные реакции команды."
+    },
+    {
+      "scene_id": "SCENE_06",
+      "title_en": "FINAL BATTLE",
+      "title_ru": "ФИНАЛЬНАЯ БИТВА",
+      "start_sec": 205.0,
+      "end_sec": 250.0,
+      "duration_sec": 45.0,
+      "shots": ["S06_01", "S06_02", "S06_03", "S06_04", "S06_05", "S06_06", "S06_07", "S06_08", "S06_09", "S06_10", "S06_11", "S06_12", "S06_13", "S06_14", "S06_15"],
+      "characters": [
+        "CHAR_01_IRON_MAN", "CHAR_02_BLACK_WIDOW", "CHAR_08_CAPTAIN_AMERICA", "CHAR_12_VISION",
+        "CHAR_14_DOCTOR_STRANGE", "CHAR_10_THOR", "CHAR_11_LOKI", "CHAR_15_ROCKET",
+        "CHAR_07_SCARLET_WITCH", "CHAR_09_CAPTAIN_MARVEL", "CHAR_05_HAWKEYE", "CHAR_13_SPIDER_MAN",
+        "CHAR_06_STAR_LORD", "CHAR_04_HULK", "CHAR_03_THANOS"
+      ],
+      "summary": "Перекличка единства команды, применение всех суперспособностей против Таноса и ослепительная белая вспышка."
+    },
+    {
+      "scene_id": "SCENE_07",
+      "title_en": "AFTER THE SNAP",
+      "title_ru": "ПОСЛЕ ЩЕЛЧКА",
+      "start_sec": 250.0,
+      "end_sec": 275.0,
+      "duration_sec": 25.0,
+      "shots": ["S07_01", "S07_02", "S07_03", "S07_04", "S07_05"],
+      "characters": ["CHAR_03_THANOS", "CHAR_02_BLACK_WIDOW", "CHAR_01_IRON_MAN", "CHAR_15_ROCKET"],
+      "summary": "Зелёный отчёт «СТАТУС ГОДА» и комедийный скетч: Танос в гарнитуре назначен ответственным исполнителем со сроком «вчера»."
+    },
+    {
+      "scene_id": "SCENE_08",
+      "title_en": "HAPPY NEW YEAR",
+      "title_ru": "ФИНАЛ И ПОЗДРАВЛЕНИЕ",
+      "start_sec": 275.0,
+      "end_sec": 290.0,
+      "duration_sec": 15.0,
+      "shots": ["S08_01", "S08_02", "S08_03"],
+      "characters": [
+        "CHAR_01_IRON_MAN", "CHAR_02_BLACK_WIDOW", "CHAR_03_THANOS", "CHAR_04_HULK", "CHAR_05_HAWKEYE",
+        "CHAR_06_STAR_LORD", "CHAR_07_SCARLET_WITCH", "CHAR_08_CAPTAIN_AMERICA", "CHAR_09_CAPTAIN_MARVEL",
+        "CHAR_10_THOR", "CHAR_11_LOKI", "CHAR_12_VISION", "CHAR_13_SPIDER_MAN", "CHAR_14_DOCTOR_STRANGE", "CHAR_15_ROCKET"
+      ],
+      "summary": "Общий командный кадр всех 15 героев, тёплая финальная речь диктора, хоровое поздравление с Новым годом и праздничный титр."
+    }
+  ]
+}

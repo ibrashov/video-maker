@@ -1,0 +1,38 @@
+================================================================================
+ГОТОВЫЕ ПРОМПТЫ ДЛЯ 3 ОСТАВШИХСЯ КЛИПОВ PoC СЦЕНЫ 4 В GOOGLE FLOW
+Проект: BCC_2026_POC_Scene4  |  Модель: Veo 3.1 - Lite (16:9, 720p, 8 сек, x1 = 10 кр)
+Итого: 30 кредитов (из 1 010 оставшихся)
+================================================================================
+
+КАК ЗАПУСТИТЬ:
+1. Обновите вкладку проекта BCC_2026_POC_Scene4 в браузере (чтобы сбросилась проверка reCAPTCHA).
+2. Выберите Видео -> Кадры (для Клипов A и C) / Ингредиенты (для Клипа B), модель Veo 3.1 - Lite, 16:9, x1 (10 бонусов).
+3. Сгенерируйте 3 клипа, скачайте их (720p Исходный размер) и положите в папку:
+   c:\dev\BCC Corporate Film 2026\generated_videos\poc_scene4\
+   под точными именами:
+     - S04_03_v2.mp4
+     - S04_03_BYVALY_AUDIO.mp4
+     - S04_05_v2.mp4
+4. Напишите мне «Скачал» — я за 10 секунд проверю их и автоматически соберу финальный 100% игровой previews\POC_SCENE4_FINAL_1080P.mp4!
+
+--------------------------------------------------------------------------------
+КЛИП A -> сохранить как: generated_videos\poc_scene4\S04_03_v2.mp4
+Режим: Видео -> Кадры  |  Первый кадр: "Woman reacting on telephone" (уже в проекте!)
+Последний кадр: ПУСТО  |  Модель: Veo 3.1 - Lite  |  16:9  |  x1 (10 кр)
+--------------------------------------------------------------------------------
+Tight 1960s Soviet comedy close-up with a slow playful push-in, warm 35mm film grain. The woman SHURIK from the start frame holds the dark corded telephone handset at her right ear silently listening to shocking news. IMPORTANT: SHURIK DOES NOT SPEAK ANY WORDS; she keeps her mouth completely silent and speechless while reacting with hilarious wide-eyed Gaidai-style silent physical comedy — she flinches slightly back from the loud phone receiver, pulls the handset two inches away from her ear staring at it in speechless disbelief, her eyebrows shooting up high behind her brown glasses, blinking rapidly, and shaking her head slightly in silent comic shock. Subtle natural office room ambience and faint muffled crackling noises from the earpiece only. No spoken words, no speech.
+
+--------------------------------------------------------------------------------
+КЛИП B -> сохранить как: generated_videos\poc_scene4\S04_03_BYVALY_AUDIO.mp4
+Режим: Видео -> Ингредиенты (БЕЗ картинки, чистый текст — нужен живой русский голос Бывалого!)
+Модель: Veo 3.1 - Lite  |  16:9  |  x1 (10 кр)
+--------------------------------------------------------------------------------
+1960s Soviet adventure comedy close-up in a dimly warm-lit retro office with a vintage rotary desk telephone. A theatrical, smug, charismatic Russian comedic villain man speaks gleefully and loudly into a black retro telephone handset with lively, expressive, hilarious boastful intonation and clear crisp Russian diction: "Нина теперь у нас! В другом банке! А вы год не закроете!" Followed by a brief mischievous triumphant chuckle. Warm 35mm film look, crisp loud clear Russian male speech audio.
+
+--------------------------------------------------------------------------------
+КЛИП C -> сохранить как: generated_videos\poc_scene4\S04_05_v2.mp4
+Режим: Видео -> Кадры  |  Первый кадр: S04_05_keyframe.png (уже в проекте!)
+Последний кадр: ПУСТО  |  Модель: Veo 3.1 - Lite  |  16:9  |  x1 (10 кр)
+(Если Veo 3.1 Lite снова даст ошибку аудио на этой фразе — выберите Omni 1.2 Flash, 720p, 5 сек, x1 = 15 кр)
+--------------------------------------------------------------------------------
+1960s Soviet adventure comedy cinematic close-up, slow gentle push-in, warm sunlit 35mm film look. The woman SHURIK from the start frame (without glasses on her face, tousled golden-brown short hair, plaid collar, brown tweed jacket) stares intensely straight ahead for two dramatic seconds with a slight humorous squint and a tiny wry determined eyebrow raise, inhales audibly, and then says crisply in a warm, lively, playfully heroic Russian female voice with charming comedic gravity: "Это уже личное!" She gives a confident slight chin nod with sparkling determined eyes. Natural warm sunlit office room tone and subtle soft suspenseful orchestral chord swell after she speaks.

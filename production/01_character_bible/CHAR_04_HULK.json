@@ -1,0 +1,33 @@
+{
+  "character_id": "CHAR_04_HULK",
+  "slug": "hulk",
+  "hero_name_ru": "Халк",
+  "employee_name": "Юля",
+  "gender": "Ж",
+  "department_role": "Устранение аварий и сбоев",
+  "original_employee_photos": [
+    "characters/yulia(hulk)/hulk.jpeg"
+  ],
+  "primary_employee_photo": "characters/yulia(hulk)/hulk.jpeg",
+  "canonical_master_image": "generated/hulk/master_v01.png",
+  "approved_generated_views": [
+    "generated/hulk/action.png",
+    "generated/hulk/front.png",
+    "generated/hulk/full_body_front.png",
+    "generated/hulk/master_v01.png",
+    "generated/hulk/profile_left.png",
+    "generated/hulk/profile_right.png",
+    "generated/hulk/three_quarter_left.png",
+    "generated/hulk/three_quarter_right.png"
+  ],
+  "facial_identity_lock": "Exact facial identity of Yulia: short blonde textured pixie cut with side-swept bangs, expressive eyebrows, drop earrings; muted emerald-green skin tone (female proportions preserved).",
+  "costume_and_prop_lock": "Structured dark charcoal-gray corporate tactical jacket with muted deep-purple panels and dark straight trousers.",
+  "voice_profile_lock": "Powerful, energetic, clear low alto female voice (understandable diction, never distorted monster growl).",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}

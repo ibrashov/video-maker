@@ -1,0 +1,28 @@
+{
+  "character_id": "CHAR_03_THANOS",
+  "slug": "thanos",
+  "hero_name_ru": "Танос",
+  "employee_name": "Юсуп",
+  "gender": "М",
+  "department_role": "Повелитель дедлайнов и незакрытых задач",
+  "original_employee_photos": [
+    "characters/yusup(thanos)/thanos.jpeg"
+  ],
+  "primary_employee_photo": "characters/yusup(thanos)/thanos.jpeg",
+  "canonical_master_image": "generated/thanos/master_v01.png",
+  "approved_generated_views": [
+    "generated/thanos/front.png",
+    "generated/thanos/master_v01.png",
+    "generated/thanos/three_quarter_left.png"
+  ],
+  "facial_identity_lock": "Exact facial proportions of Yusup: thick dark eyebrows, dark eyes, short spiky black hair, confident smirk, chin dimple; muted lavender-purple skin tone (NO Josh Brolin face, NO ribbed alien chin, uncovered head).",
+  "costume_and_prop_lock": "Heavy engraved antique-gold and dark slate-blue armor; ornate golden Infinity Gauntlet with 6 glowing stones strictly on LEFT hand.",
+  "voice_profile_lock": "Deep resonant dramatic bass-baritone with theatrical comedic gravity.",
+  "negative_constraints": [
+    "NO Hollywood actor face replacement",
+    "NO face morphing or age alteration",
+    "NO helmet or mask covering face during speech",
+    "NO costume color or armor design drift",
+    "NO gender swap"
+  ]
+}
