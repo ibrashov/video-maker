@@ -1,0 +1,80 @@
+{
+  "mode": "V2_1_MULTI_PROVIDER_REMASTER_NO_NEW_GENERATION",
+  "baseline_preserved": "c:\\dev\\BCC Corporate Film 2026\\previews\\POC_SCENE4_FINAL_1080P.mp4",
+  "output_file": "c:\\dev\\BCC Corporate Film 2026\\previews\\POC_SCENE4_V2_REMASTERED_1080P.mp4",
+  "srt_file": "c:\\dev\\BCC Corporate Film 2026\\editing\\poc_scene4_v2_remastered.srt",
+  "duration_sec": 30.042,
+  "strictly_within_30s": false,
+  "credits_spent": 0,
+  "color_space": "bt709",
+  "pre_norm_audio_stats": {
+    "input_i": "-22.02",
+    "input_tp": "-7.09",
+    "input_lra": "4.80",
+    "input_thresh": "-33.81",
+    "output_i": "-13.26",
+    "output_tp": "-1.80",
+    "output_lra": "3.70",
+    "output_thresh": "-25.04",
+    "normalization_type": "dynamic",
+    "target_offset": "-0.74"
+  },
+  "timeline_segments": [
+    {
+      "shot": "S04_01_A",
+      "provider": "Veo 3.1 - Lite",
+      "trim": "0.15s-1.20s",
+      "dur": 1.05,
+      "role": "Typing setup"
+    },
+    {
+      "shot": "S04_01B",
+      "provider": "Deterministic 1080p",
+      "trim": "0.00s-1.05s",
+      "dur": 1.05,
+      "role": "Motivated POV monitor insert + live typing L-cut + room tone"
+    },
+    {
+      "shot": "S04_01_B",
+      "provider": "Veo 3.1 - Lite",
+      "trim": "3.00s-6.95s",
+      "dur": 3.6,
+      "role": "Sigh, watch glance, smile, handset grab"
+    },
+    {
+      "shot": "S04_02",
+      "provider": "Veo 3.1 - Lite",
+      "trim": "0.25s-4.70s",
+      "dur": 4.45,
+      "role": "Russian call + wait while handset at right ear (match-on-action)"
+    },
+    {
+      "shot": "S04_03",
+      "provider": "Veo 3.1 - Lite (video + phone-EQ audio)",
+      "trim": "0.00s-6.15s",
+      "dur": 6.15,
+      "role": "Phone click + Byvaly at +0.15s + clean hand-drop reaction tail"
+    },
+    {
+      "shot": "S04_04",
+      "provider": "Veo 3.1 - Lite (exposure-lifted)",
+      "trim": "0.30s-7.75s",
+      "dur": 7.45,
+      "role": "Glasses removal + unclipped dialogue + FULL closing half-smile"
+    },
+    {
+      "shot": "S04_05",
+      "provider": "Omni 1.2 Flash (exposure/sat matched to Veo)",
+      "trim": "0.25s-4.90s",
+      "dur": 4.65,
+      "role": "Pause + Это уже личное! + native brass chord & nod"
+    },
+    {
+      "shot": "END_CARD",
+      "provider": "Deterministic 1960s Wipe + Native Brass Reverb Tail",
+      "trim": "0.00s-2.25s (-0.50s wipe)",
+      "dur": 1.95,
+      "role": "Zero harmonic clash resolve + fade-to-black"
+    }
+  ]
+}

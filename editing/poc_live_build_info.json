@@ -1,0 +1,12 @@
+{
+  "mode": "HYBRID_3_LIVE_VEO_PLUS_2_PENDING",
+  "output": "c:\\dev\\BCC Corporate Film 2026\\previews\\POC_SCENE4_HYBRID_LIVE_1080P.mp4",
+  "srt": "c:\\dev\\BCC Corporate Film 2026\\editing\\poc_scene4_hybrid.srt",
+  "duration_sec": 29.38,
+  "in_24_30s_window": true,
+  "live_veo_clips_included": [
+    "S04_01",
+    "S04_02",
+    "S04_04"
+  ]
+}

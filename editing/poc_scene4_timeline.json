@@ -1,0 +1,47 @@
+{
+  "mode": "PREVIS_ANIMATIC",
+  "output_file": "c:\\dev\\BCC Corporate Film 2026\\previews\\POC_SCENE4_ANIMATIC_1080P.mp4",
+  "srt_file": "c:\\dev\\BCC Corporate Film 2026\\editing\\poc_scene4.srt",
+  "duration_sec": 29.54,
+  "in_target_24_30s": true,
+  "resolution": "1920x1080",
+  "fps": 24,
+  "shot_breakdown": [
+    {
+      "shot": "S04_01",
+      "duration_sec": 3.5
+    },
+    {
+      "shot": "S04_01B",
+      "duration_sec": 2.5
+    },
+    {
+      "shot": "S04_02",
+      "duration_sec": 4.18
+    },
+    {
+      "shot": "S04_03",
+      "duration_sec": 6.19
+    },
+    {
+      "shot": "S04_04",
+      "duration_sec": 6.48
+    },
+    {
+      "shot": "S04_05",
+      "duration_sec": 4.02
+    },
+    {
+      "shot": "END_CARD",
+      "duration_sec": 3.0
+    }
+  ],
+  "dialogue_cues_sec": {
+    "S04_02_call": 6.55,
+    "S04_03_competitor": 10.53,
+    "S04_04_glasses": 17.12,
+    "S04_05_pause_start": 22.85,
+    "S04_05_personal": 24.85,
+    "heroic_cue": 26.32
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "mode": "100_PERCENT_LIVE_ACTION_FINAL_POC",
+  "output_file": "c:\\dev\\BCC Corporate Film 2026\\previews\\POC_SCENE4_FINAL_1080P.mp4",
+  "srt_file": "c:\\dev\\BCC Corporate Film 2026\\editing\\poc_scene4_final.srt",
+  "duration_sec": 30.04,
+  "strictly_within_24_30s": false,
+  "static_photo_shots": 0,
+  "robotic_tts_tracks": 0,
+  "clips_used": [
+    {
+      "shot": "S04_01",
+      "model": "Veo 3.1 - Lite",
+      "trim": "2.65s–7.05s",
+      "dur": 4.05
+    },
+    {
+      "shot": "S04_01B",
+      "model": "Deterministic Python+FFmpeg",
+      "trim": "0.00s–1.30s",
+      "dur": 1.2
+    },
+    {
+      "shot": "S04_02",
+      "model": "Veo 3.1 - Lite",
+      "trim": "0.25s–5.65s",
+      "dur": 5.05
+    },
+    {
+      "shot": "S04_03",
+      "model": "Veo 3.1 - Lite (video S04_03_v2 + phone-EQ audio BYVALY)",
+      "trim": "0.00s–5.80s",
+      "dur": 5.8
+    },
+    {
+      "shot": "S04_04",
+      "model": "Veo 3.1 - Lite",
+      "trim": "0.25s–7.45s (100% unclipped)",
+      "dur": 7.2
+    },
+    {
+      "shot": "S04_05",
+      "model": "Omni 1.2 Flash",
+      "trim": "0.20s–4.55s",
+      "dur": 4.75
+    },
+    {
+      "shot": "END_CARD",
+      "model": "Deterministic 1960s Cinema Wipe + Heroic Resolve",
+      "trim": "0.00s–1.65s (-0.35s wipe)",
+      "dur": 2.35
+    }
+  ]
+}
