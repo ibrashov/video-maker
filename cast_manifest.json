@@ -1,0 +1,378 @@
+{
+  "project": "МСТИТЕЛИ ЦОС: ФИНАЛ ГОДА",
+  "duration_max_seconds": 290,
+  "character_count": 15,
+  "employee_count": 14,
+  "unique_reference_count": 19,
+  "characters": [
+    {
+      "id": "hulk",
+      "employee": "Юля",
+      "character_ru": "Халк",
+      "role": "Устранение аварий и сбоев",
+      "folder": "characters/yulia(hulk)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/yulia(hulk)/hulk.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 18.38.26.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            960,
+            1280
+          ],
+          "sha256": "038cc45c42b47ef7f159486d2f10f3af9e8c5b5aaf2f15b20378f19b56bc2715"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Халка. Зелёная кожа и сила, но лицо, возраст, короткая светлая причёска и естественные пропорции лица остаются узнаваемыми."
+    },
+    {
+      "id": "thanos",
+      "employee": "Юсуп",
+      "character_ru": "Танос",
+      "role": "Дедлайн, хаос и незакрытые задачи",
+      "folder": "characters/yusup(thanos)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/yusup(thanos)/thanos.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 18.39.33.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            960,
+            1280
+          ],
+          "sha256": "6c0512624f5109bc8923c641469e4ac510bfd83eecedd2647a7439746b45db21"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Золотая броня, фиолетовая кожа, перчатка бесконечности. Сохранять характерные пропорции лица и короткую причёску; не подменять лицо актёром."
+    },
+    {
+      "id": "iron_man",
+      "employee": "Гульнара",
+      "character_ru": "Железный человек",
+      "role": "Руководитель Дирекции операционных процессов",
+      "folder": "characters/gulnara(iron_man)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/gulnara(iron_man)/iron_man.png",
+          "original_filename": "image(20261125-160008).png",
+          "primary": true,
+          "dimensions_px": [
+            720,
+            957
+          ],
+          "sha256": "260309b5d303bbfae7f7788edb1718079ee00b9431fcabced91c964971ef0f0a"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Главная героиня. Красно-золотая броня, лицо открыто, реактор на груди. Сохранить волнистую тёмную причёску. Начать производство с неё."
+    },
+    {
+      "id": "black_widow",
+      "employee": "Раушан",
+      "character_ru": "Чёрная вдова",
+      "role": "Руководитель Дирекции сопровождения партнёров",
+      "folder": "characters/raushan(black_widow)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/raushan(black_widow)/black_widow.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-24 at 19.32.13(1).jpeg",
+          "primary": true,
+          "dimensions_px": [
+            1200,
+            1600
+          ],
+          "sha256": "7ca8a2a3a709818620b6ae13cd028a03fad286b0c540a395b08df2a18e90997a"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Главная героиня. Чёрный тактический костюм с красными акцентами, планшет. Сохранить очки и короткую причёску, если пользователь не попросит иначе."
+    },
+    {
+      "id": "hawkeye",
+      "employee": "Асель",
+      "character_ru": "Соколиный глаз",
+      "role": "Контроль и точность",
+      "folder": "characters/asel(hawkeye)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/asel(hawkeye)/hawkeye.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 18.41.38.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            1200,
+            1600
+          ],
+          "sha256": "6f90086c103dcc9192fb5dfb3f74ba7f9847fb5e0c3c99aa9377ccd46730ac9c"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Соколиного глаза, чёрно-фиолетовый костюм и лук, открытое лицо, сохранить тёмные волосы."
+    },
+    {
+      "id": "star_lord",
+      "employee": "Жанайым",
+      "character_ru": "Звёздный Лорд",
+      "role": "Коммуникации и настроение команды",
+      "folder": "characters/zhanaiym(star_lord)/",
+      "employee_reference_count": 2,
+      "reference_files": [
+        {
+          "path": "characters/zhanaiym(star_lord)/star_lord_01.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 18.41.50.jpeg",
+          "primary": false,
+          "dimensions_px": [
+            1200,
+            1600
+          ],
+          "sha256": "a8254ea08cf0957bcae2b2147172bc114052d7f65b911c64a15dba659f595165"
+        },
+        {
+          "path": "characters/zhanaiym(star_lord)/star_lord_02.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 20.33.26.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            960,
+            1280
+          ],
+          "sha256": "4a3bf03c707a75d6016b07eebaef7230e12b01e0ace944bc5dc6501cd5999560"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Звёздного Лорда, бордовая куртка и наушники. Второе фото предпочтительно для лица; мишура с первого фото не нужна."
+    },
+    {
+      "id": "scarlet_witch",
+      "employee": "Зарина",
+      "character_ru": "Алая Ведьма",
+      "role": "Магия сложных случаев",
+      "folder": "characters/zarina(scarlet_witch)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/zarina(scarlet_witch)/scarlet_witch.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 18.42.05.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            1200,
+            1600
+          ],
+          "sha256": "f8914f7806b732882008fed88f7ce4b5a2fed8545e3e66582d01dc476e702b00"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Тёмно-красный костюм, корона, красная магия. На исходнике сильный цветовой фильтр; не принимать его за естественный цвет кожи."
+    },
+    {
+      "id": "captain_america",
+      "employee": "Айнура",
+      "character_ru": "Капитан Америка",
+      "role": "Регламенты и порядок",
+      "folder": "characters/ainura(captain_america)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/ainura(captain_america)/captain_america.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 18.45.07.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            430,
+            993
+          ],
+          "sha256": "26f5a3b055ba4d576580d7cbb68b0a171490c0c505466d17fe4589d7c6e70221"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Капитана Америки, сине-красный костюм и щит, лицо открыто."
+    },
+    {
+      "id": "captain_marvel",
+      "employee": "Арай",
+      "character_ru": "Капитан Марвел",
+      "role": "Спасение критических ситуаций",
+      "folder": "characters/arai(captain_marvel)/",
+      "employee_reference_count": 4,
+      "reference_files": [
+        {
+          "path": "characters/arai(captain_marvel)/captain_marvel_01.png",
+          "original_filename": "image(20261125-160315).png",
+          "primary": false,
+          "dimensions_px": [
+            900,
+            1600
+          ],
+          "sha256": "98bef81e11abc00417be803b903b8346d50db4094a4cfcfea743bf3a4976df54"
+        },
+        {
+          "path": "characters/arai(captain_marvel)/captain_marvel_02.png",
+          "original_filename": "image(20261125-160317).png",
+          "primary": true,
+          "dimensions_px": [
+            828,
+            1472
+          ],
+          "sha256": "5d9b71ecba6f29288011cc5ed6e25b8a70cf3711ca3c8954d2a646ed1b4ab426"
+        },
+        {
+          "path": "characters/arai(captain_marvel)/captain_marvel_03.png",
+          "original_filename": "image(20261125-160320).png",
+          "primary": false,
+          "dimensions_px": [
+            828,
+            1472
+          ],
+          "sha256": "732e54b9532f490ee3b9c735ca87edae283b4d3e1154143b5c498d4a019daec7"
+        },
+        {
+          "path": "characters/arai(captain_marvel)/captain_marvel_04.png",
+          "original_filename": "image(20261125-160324).png",
+          "primary": false,
+          "dimensions_px": [
+            828,
+            1472
+          ],
+          "sha256": "c04fac98b1cd9e4f580cd11f365b3eec9be4e7ccc2cd62df479b7d305043c31e"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Красно-синий костюм, золотая звезда, космическая энергия. Все четыре фото — референсы; второе предложено как основной портрет."
+    },
+    {
+      "id": "thor",
+      "employee": "Ира",
+      "character_ru": "Тор",
+      "role": "Сила переговоров",
+      "folder": "characters/ira(thor)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/ira(thor)/thor.jpeg",
+          "original_filename": "WhatsApp Image 2026-11-25 at 20.32.51.jpeg",
+          "primary": true,
+          "dimensions_px": [
+            600,
+            1320
+          ],
+          "sha256": "277e50db6a9f5ffb747bbe4b10b98a002019013cb26d0de18bce4ff65b3b995b"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Тора, серебристая броня, красный плащ, молот. Исходник — скриншот; использовать только портрет, не интерфейс."
+    },
+    {
+      "id": "loki",
+      "employee": "Тахмина",
+      "character_ru": "Локи",
+      "role": "Переговоры и дипломатия",
+      "folder": "characters/tahmina(loki)/",
+      "employee_reference_count": 2,
+      "reference_files": [
+        {
+          "path": "characters/tahmina(loki)/loki_01.png",
+          "original_filename": "image(20261125-160439).png",
+          "primary": true,
+          "dimensions_px": [
+            501,
+            1448
+          ],
+          "sha256": "b05f3ae5463e796aa47229018058c54a0cbf9cb87cbc26ab542a76d5db7c66a1"
+        },
+        {
+          "path": "characters/tahmina(loki)/loki_02.png",
+          "original_filename": "image(20261125-160443).png",
+          "primary": false,
+          "dimensions_px": [
+            1080,
+            1440
+          ],
+          "sha256": "78f5da41666a44d982136ca548ba07341a2ee03d7c4fa0f664d4f9b59c7e368e"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Локи, изумрудно-золотой образ, корона, голографические контракты. Первое фото предложено как основное."
+    },
+    {
+      "id": "vision",
+      "employee": "Айжан",
+      "character_ru": "Вижн",
+      "role": "Аналитика и логика",
+      "folder": "characters/aizhan(vision)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/aizhan(vision)/vision.png",
+          "original_filename": "image(20261125-160459).png",
+          "primary": true,
+          "dimensions_px": [
+            1200,
+            1600
+          ],
+          "sha256": "5b426440ed4dbb7e9f07d5a3f7b5627f3a5f570eb176f4af9abe4ebeb492d2a8"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Вижна, бордово-зелёный костюм, камень на лбу. Фантастические детали не должны разрушать человеческие черты лица."
+    },
+    {
+      "id": "spider_man",
+      "employee": "Жасулан",
+      "character_ru": "Человек-паук",
+      "role": "Многозадачность",
+      "folder": "characters/zhasulan(spider_man)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/zhasulan(spider_man)/spider_man.png",
+          "original_filename": "image(20261125-160523).png",
+          "primary": true,
+          "dimensions_px": [
+            1200,
+            1600
+          ],
+          "sha256": "25aa57661e7c2a5fd2aacabae66f65055dd60478a30666e3afb3d9da4b07e2db"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Красно-синий костюм, цифровая паутина. Открытое лицо в диалогах, маска только по необходимости в экшене."
+    },
+    {
+      "id": "doctor_strange",
+      "employee": "Рита",
+      "character_ru": "Доктор Стрэндж",
+      "role": "Эксперт по сложным процессам",
+      "folder": "characters/rita(doctor_strange)/",
+      "employee_reference_count": 1,
+      "reference_files": [
+        {
+          "path": "characters/rita(doctor_strange)/doctor_strange.png",
+          "original_filename": "image(20261125-160539).png",
+          "primary": true,
+          "dimensions_px": [
+            899,
+            1599
+          ],
+          "sha256": "bdfb72017d1efbbca0e7f36d865e7796cdf051464e23b9ee00ac25df22765a72"
+        }
+      ],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "Женская версия Доктора Стрэнджа, синий костюм, красный плащ и золотые порталы. Сохранить индивидуальные черты лица, включая родинку возле носа."
+    },
+    {
+      "id": "rocket",
+      "employee": "Оригинальный персонаж",
+      "character_ru": "Ракета",
+      "role": "Технические решения",
+      "folder": "characters/original(rocket)/",
+      "employee_reference_count": 0,
+      "reference_files": [],
+      "design_status": "not_generated_or_approved",
+      "adaptation_notes": "По прямому указанию пользователя остаётся енотом Ракетой. Не заменять лицо сотрудником; фотографий сотрудника нет и не требуется."
+    }
+  ]
+}
