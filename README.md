@@ -1,64 +1,64 @@
 # AI Video Production Pipeline — BCC Corporate Film 2026
 
-> **Проект:** Короткометражный ИИ-фильм **«Кавказская пленница — Операция: закрытие года»** (и сопутствующие материалы **«Мстители ЦОС: Финал года»**)  
-> **Формат:** 1920×1080 (Full HD), Rec.709, 24/30 fps, звук `-14.0 LUFS`  
-> **Подход:** Мультипровайдерный ИИ-пайплайн + 8 специализированных агентских навыков + детерминированный Python/FFmpeg-мастеринг
+> **Project:** Short AI-generated corporate film **"Kavkazskaya Plennitsa — Operation: Year-End Closing"** (and accompanying **"Avengers: Year-End Finale"** materials)  
+> **Format:** 1920×1080 (Full HD), Rec.709, 24/30 fps, audio mastered to `-14.0 LUFS`  
+> **Approach:** Multi-provider AI pipeline + 8 specialized agent skills + deterministic Python/FFmpeg post-production
 
 ---
 
-## 1. Идея и суть подхода
+## 1. Core Idea & Methodology
 
-Вместо того чтобы генерировать видео «в лоб» одним инструментом, в этом проекте была построена **полноценная виртуальная киностудия** на базе комбинации нескольких ИИ-моделей, агентских ролей и программного пост-продакшна.
+Instead of generating video with a single prompt-to-video tool, this project implements a **full virtual film studio** combining multiple AI models, specialized agent roles, and programmatic post-production.
 
-Главная проблема генеративного видео — **нестабильность лиц, освещения, цвета и высокая стоимость генераций**. Чтобы решить её, весь процесс был разбит на строгие этапы:
-1. **Pre-production & Библии проекта** (сценарий, каст, библия персонажей, режиссёрская библия).
-2. **Мультиагентная система управления** (8 профильных навыков в `.agents/skills/`).
-3. **Двухпуловая маршрутизация генераций** (разделение задач между моделями по их сильным сторонам и квотам).
-4. **Детерминированная графика и монтаж на Python + FFmpeg** (титры, постеры, цветокоррекция, нормализация звука без траты ИИ-кредитов).
-5. **Многоуровневый контроль качества (QC)** и аудит переходов.
+The biggest challenge in generative AI video is **inconsistency in faces, lighting, color grading, and high generation costs**. To solve this, the workflow was structured into strict stages:
+1. **Pre-production & Project Bibles** (screenplay, cast manifest, character bible, director bible).
+2. **Multi-Agent Studio System** (8 specialized skills in `.agents/skills/`).
+3. **Dual-Pool Model Routing** (splitting tasks across providers based on their strengths and quota budgets).
+4. **Deterministic Graphics & Editing via Python + FFmpeg** (titles, posters, overlays, color matching, and audio mastering at `0` AI credits).
+5. **Multi-Stage Quality Control (QC)** and transition auditing.
 
 ---
 
-## 2. Какие инструменты и модели комбинировались
+## 2. Tools & Models Combined
 
-| Слой пайплайна | Инструмент / Модель | Зачем использовался |
+| Pipeline Layer | Tool / Model | Role in the Project |
 | :--- | :--- | :--- |
-| **Pool A (Диалоги и актёрская игра)** | **Gemini Web** | Крупные планы, эмоциональные реакции и диалоговые сцены |
-| **Pool B (Ключевые кадры)** | **Nano Banana Pro** (Google Flow) | Бесплатные Character Sheets (Turnaround + 5 эмоций) и сцеплённые ключевые кадры (`0` кредитов) |
-| **Pool B (Экшн и окружение)** | **Veo 3.1 Lite** & **Omni 1.2 Flash** | Динамичные сцены, погони, пейзажи, общие планы |
-| **Агентская оркестрация** | **8 AI-навыков** (`.agents/skills/`) | Разделение ролей: режиссёр, оператор, промпт-инженер, звукорежиссёр, монтажёр, QC и продюсер |
-| **Графика и оверлеи** | **Python + Pillow** | Генерация титров, постеров, плашек и интерфейсов в 1080p (`0` кредитов, 100% читаемость текста) |
-| **Монтаж и мастеринг** | **Python + FFmpeg** | Склейка сцен, J/L-cuts, выравнивание яркости/цвета (Rec.709), сведение звука до `-14 LUFS` |
+| **Pool A (Dialogue & Acting)** | **Gemini Web** | Close-ups, emotional reactions, and dialogue-driven scenes |
+| **Pool B (Keyframes & Sheets)** | **Nano Banana Pro** (Google Flow) | Free Character Sheets (turnaround + 5 emotions) and chained keyframes (`0` credits) |
+| **Pool B (Action & Environments)** | **Veo 3.1 Lite** & **Omni 1.2 Flash** | Dynamic action shots, chases, landscapes, and wide establishing shots |
+| **Agent Orchestration** | **8 AI Skills** (`.agents/skills/`) | Role separation: Director, Cinematographer, Continuity Supervisor, Prompter, Sound Designer, Editor, QC, Production Manager |
+| **Graphics & Overlays** | **Python + Pillow** | 1080p titles, posters, UI cards, and alerts (`0` credits, 100% legible Cyrillic typography) |
+| **Editing & Mastering** | **Python + FFmpeg** | Scene assembly, J/L-cuts, brightness/color normalization (Rec.709), and `-14 LUFS` audio mastering |
 
 ---
 
-## 3. Ключевые методы, использованные в проекте
+## 3. Key Techniques Used
 
-### 3.1. Двухпуловое управление бюджетом и маршрутизация
-- Все генерации разделены на **Pool A** (квоты `gemini.google.com`) и **Pool B** (кредиты `flow.google.com`).
-- Правила выбора модели зафиксированы в `MODEL_ROUTING_RULES.md` и `GENERATION_PROVIDER_COMPARISON.md`.
-- Учёт расходов ведётся в `CREDIT_BUDGET.md` — критичный резерв кредитов сохраняется на финальные сцены.
+### 3.1. Dual-Pool Quota & Budget Management
+- Generations are split between **Pool A** (`gemini.google.com` quotas) and **Pool B** (`flow.google.com` credits).
+- Model selection rules are documented in `MODEL_ROUTING_RULES.md` and `GENERATION_PROVIDER_COMPARISON.md`.
+- Credit tracking is managed in `CREDIT_BUDGET.md` to preserve a reserve for final scenes.
 
-### 3.2. Кросс-провайдерный Continuity (непрерывность)
-- Так как разные модели (`Veo`, `Omni`, `Gemini`) дают разную яркость, насыщенность и цветовой профиль, был разработан стандарт `CROSS_PROVIDER_CONTINUITY.md`.
-- При сборке на FFmpeg применялась программная нормализация: скачок яркости между `Veo → Omni` был снижен с `+28.9` до `+4.2` (в **6.9 раза** ровнее), разброс насыщенности — с `8.5` до `1.1`, а цветовой тег приведён к `bt709`.
+### 3.2. Cross-Provider Continuity
+- Because different models (`Veo`, `Omni`, `Gemini`) produce different luminance, saturation, and color profiles, `CROSS_PROVIDER_CONTINUITY.md` defines a unified normalization standard.
+- During FFmpeg assembly, programmatic color/luma matching reduced the `Veo → Omni` brightness jump from `+28.9` to `+4.2` (**6.9× smoother**), saturation variance from `8.5` to `1.1`, and standardized color tags to `bt709`.
 
-### 3.3. 18-пунктный промптинг и 38-колоночный Shot List
-- Каждый кадр описан в `SHOT_LIST.csv` (54 кадра × 38 колонок: таймкоды, реплики, движение камеры, свет, провайдер, статус).
-- Промпты строятся по единому шаблону `VIDEO_PROMPT_TEMPLATE.md`, что исключает «галлюцинации» стиля.
+### 3.3. 18-Point Prompting & 38-Column Shot List
+- Every shot is tracked in `SHOT_LIST.csv` (54 shots × 38 columns: timecodes, dialogue, camera movement, lighting, provider, and approval status).
+- Prompts follow the structured 18-point template in `VIDEO_PROMPT_TEMPLATE.md` to prevent style drift.
 
-### 3.4. Детерминированная графика и звук
-- ИИ-модели плохо рендерят кириллический текст в видео. Поэтому все русские титры, постеры и оверлеи рендерятся скриптами на **Python + Pillow** (`graphics/render_all_film_graphics.py`, `v3_render_poster_and_queue.py`).
-- Аудио-пайплайн (`v3_build_manifest_audio_gfx.py`) собирает диалоги, комнатный тон (room tone), SFX и музыку с устранением окон мёртвой тишины и финальным лимитером `-14 LUFS`.
+### 3.4. Deterministic Graphics & Audio Mastering
+- Generative video models struggle with rendering crisp text. All titles, posters, and UI overlays are rendered deterministically using **Python + Pillow** (`graphics/render_all_film_graphics.py`, `v3_render_poster_and_queue.py`).
+- The audio pipeline (`v3_build_manifest_audio_gfx.py`) layers dialogue, continuous room tone, SFX, and music, eliminating dead-silence gaps and mastering to `-14 LUFS`.
 
 ---
 
-## 4. Структура репозитория
+## 4. Repository Structure
 
-- `.agents/skills/` — 8 специализированных агентских навыков (от режиссёра до QC).
-- `01_SCRIPT_RU.md`, `02_CAST.md`, `03_VISUAL_PROMPTS_RU.md`, `04_PRODUCTION_PLAN.md` — базовая документация и сценарий.
-- `DIRECTOR_BIBLE.md`, `CHARACTER_BIBLE.md`, `STORYBOARD.md` — художественные и режиссёрские библии.
-- `MODEL_ROUTING_RULES.md`, `CREDIT_BUDGET.md`, `CROSS_PROVIDER_CONTINUITY.md`, `VIDEO_PROMPT_TEMPLATE.md` — методология мультипровайдерной генерации.
-- `QUALITY_CONTROL.md`, `TRANSITION_AUDIT.md`, `DIRECTOR_REVIEW.md`, `PROGRESS.md` — аудит качества и журнал производства.
-- `v3_save_nina/` и корневые `v3_*.py` — автоматизация пайплайна сборки, аудита и рендеринга финального фильма.
-- `editing/`, `graphics/`, `audio/`, `prompts/`, `storyboard/`, `screenplay/`, `production/`, `reports/` — рабочие модули по этапам производства.
+- `.agents/skills/` — 8 specialized AI filmmaking skills (Director to QC).
+- `01_SCRIPT_RU.md`, `02_CAST.md`, `03_VISUAL_PROMPTS_RU.md`, `04_PRODUCTION_PLAN.md` — base script, cast, and production plan.
+- `DIRECTOR_BIBLE.md`, `CHARACTER_BIBLE.md`, `STORYBOARD.md` — creative and visual bibles.
+- `MODEL_ROUTING_RULES.md`, `CREDIT_BUDGET.md`, `CROSS_PROVIDER_CONTINUITY.md`, `VIDEO_PROMPT_TEMPLATE.md` — multi-provider generation methodology.
+- `QUALITY_CONTROL.md`, `TRANSITION_AUDIT.md`, `DIRECTOR_REVIEW.md`, `PROGRESS.md` — QC gates, audits, and production log.
+- `v3_save_nina/` and root `v3_*.py` — automated assembly, audit, and rendering pipeline scripts.
+- `editing/`, `graphics/`, `audio/`, `prompts/`, `storyboard/`, `screenplay/`, `production/`, `reports/` — modular production assets and scripts.
