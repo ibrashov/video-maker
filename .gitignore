@@ -1,0 +1,31 @@
+# Large media & generated binaries (too large for GitHub)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.aac
+*.jfif
+
+# Temporary & output directories
+tmp_*/
+**/tmp_*/
+output/
+12_output/
+previews/
+generated/
+generated_images/
+generated_videos/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
